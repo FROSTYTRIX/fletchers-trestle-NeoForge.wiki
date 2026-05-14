@@ -1,0 +1,22 @@
+# Modular Bows
+
+> Custom-built long-range weapons tailored to your specific needs. Unlike standard bows, modular bows are defined by the materials used in their construction.
+
+## Assembly
+Modular Bows must be assembled at a **Fletching Table** using the **first tab (Weaponry)**.
+
+### Required Components
+To craft a bow, you must have the following:
+* 2x Pliable Limbs (e.g., Pliable Oak Limbs)
+* 1x Riser (Wood, Copper, or Iron)
+* 1x String (Flax String or High Tension String)
+
+## Material Impact
+The performance of your bow is dictated by its parts:
+* **Risers:** Wood is lightweight but fragile. Copper and Iron Risers offer significantly greater durability and include modifiers.
+* **Limbs:** The type of wood used for your Pliable Limbs determines the base draw speed and power of the weapon.
+* **Strings:** High Tension Strings require metal risers and provide much faster projectile velocities.
+To learn the modifiers and different values, check the [[Materials & Stats]] page.
+
+## Tuning
+Once components are placed, you must complete the **Tuning Minigame** to finalize the weapon. The better the tune grants, the faster the draw.
