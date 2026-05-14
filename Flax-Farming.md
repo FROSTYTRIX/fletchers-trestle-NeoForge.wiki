@@ -15,7 +15,7 @@
 3. **Harvesting:** Once the plant reaches its final height (Stage 8), breaking it will yield **Flax** and additional **Flax Seeds**. the final height 
 
 ## 🧵 Usage
-### Processing
+### 🔨Processing
 Standard **Flax** fibers must be crafted into **Flax String** before they can be used as a modular component.
 
 | Ingredient | Pattern | Result |
