@@ -5,15 +5,15 @@
 
 ### 🪵 The Woodworking Pipeline
 * [[Flax Farming]]
-* [[The Steam Box]]
 * [[The Shaving Horse]]
+* [[The Steam Box]]
 * [[The Fletching Table]]
 
 ### 🏹 Modular Equipment
 * [[Modular Bows]]
-* [[Modular Crossbows]]
 * [[Modular Arrows]]
 * [[The Quiver]]
+* [[Modular Crossbows]]
 
 ### 📜 Reference
 * [[Materials & Stats]]
@@ -24,4 +24,4 @@
 ### 🛠️ Technical Info
 * [[Configuration]]
 * [[Developer API & Tags]]
-* [[Compatibility (JEI)]]
+* [[Compatibility]]
