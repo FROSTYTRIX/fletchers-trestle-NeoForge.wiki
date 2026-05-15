@@ -56,7 +56,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 ### 1. Arrow Heads
 
 | Head Type | Damage Mult| Modifiers |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **Flint** | 1x | None |
 | **Broadhead** | 1.15x | Hemorrhage |
 | **Bodkin Point**| 1x | Piercing |
@@ -102,7 +102,7 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 Fletchings control the arrow's "Drag" (how fast it slows down in the air) and its "Spread" (random deviation).
 
 | Fletching Type | Inaccuracy Mult | Modifiers |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **Feather** | 1.0x | None |
 | **Rigid** | 0.84x | None |
 | **Trailing** | 0.75x | Stable |
