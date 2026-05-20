@@ -60,7 +60,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 | **Flint** | 1x | None |
 | **Broadhead** | 1.15x | Hemorrhage |
 | **Bodkin Point**| 1x | Piercing |
-| **Barbed Tip** | 1x | Hemorrhage |
+| **Barbed Tip** | 1x | Puller |
 | **Rosance Tip** | 1x | Resonance |
 | **Weighted Blunt**| 1.05x | Distance |
 | **Weighted Hook**| 0.5x | Grappling |
@@ -68,6 +68,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 
 **Hemorrhage**: Applies the **Bleed** status effect for 60s.
 **Piercing**: Ignores a portion of the target's armor value.
+**Puller**: Pulls the entity hit toward the shooter.
 **Resonance**: Deals 30% of the initial damage after a delay of 1 second.
 **Distance**: For each block travelled, the arrow deals 1% more damage.
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
@@ -83,7 +84,7 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 | **Spruce** | 1.1x  | 1x | None |
 | **Jungle** | 1x  | 1x | Bounce |
 | **Acacia** | 1x | 1x | Boost |
-| **Dark Oak** | 1x | 1.6x | None |
+| **Dark Oak** | 1x | 1.6x | Pierce |
 | **Mangrove** | 1x | 1x | Slower |
 | **Cherry** | 1x | 1x  | Health Steal |
 | **Pale Oak** | 1x | 1x | Backstab |
@@ -92,6 +93,7 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 
 **Bounce**: Allows the arrow to bounce up to 3 times off a block. Each bounce has an 85% chance of happening.
 **Boost**: After 0.5s, the arrow receives a 40% speed boost.
+**Boost**: Has the Piercing enchant.
 **Slower**: Gives the enemy Slowness III for 80 seconds.
 **Health Steal**: Gives the shooter 1 heart back if the arrow hits an entity.
 **Backstab**: If shot from behind, the enemy receives 40% more damage.
@@ -113,4 +115,4 @@ Fletchings control the arrow's "Drag" (how fast it slows down in the air) and it
 
 **Homing**: Will (partially) home toward the aimed entity.
 **Recovery**: When the arrow hits an entity, it has a 25% chance of dropping instead of disappearing.
-**Ghostly**: Passes through leaves/glass blocks (W.I.P)
+**Ghostly**: Passes through the first block it's supposed to hit 
