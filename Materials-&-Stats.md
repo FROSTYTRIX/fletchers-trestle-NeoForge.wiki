@@ -24,7 +24,7 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 | **Oak** | 20:1| 1x | None |
 | **Birch** | 10:0.5 | 0.7x | None |
 | **Spruce** | 22:1.1 | 1x | Punch |
-| **Jungle** | 18:1.9 | 0.9x | Agility |
+| **Jungle** | 18:0.9 | 0.9x | Agility |
 | **Acacia** | 20:1 | 1x | Speedy |
 | **Dark Oak** | 35:1.75 | 1.6x | None |
 | **Mangrove** | 22:1.1 | 1x | Amphibious |
@@ -35,7 +35,7 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 
 **Punch**: Has Punch I enchant by default
 **Agility**: Allows the player to walk normally while drawing their bow. (no speed debuff)
-**Speedy**: Gives the player Speed II after shooting for 30 seconds.
+**Speedy**: Gives the player Speed II after shooting (30 ticks = 1.5 seconds — short).
 **Amphibious**: Lowers drag while the arrow is underwater.
 **Slow Fall**: While the player draws/aims mid-air, he is given the slow-falling effect.
 **Ignited**: Bow has Flame enchant by default
@@ -61,18 +61,20 @@ An arrow's flight path, damage, and utility are determined by the combination of
 | **Broadhead** | 1.15x | Hemorrhage |
 | **Bodkin Point**| 1x | Piercing |
 | **Barbed Tip** | 1x | Puller |
-| **Rosance Tip** | 1x | Resonance |
+| **Resonance Tip** | 1x | Resonance |
 | **Weighted Blunt**| 1.05x | Distance |
 | **Weighted Hook**| 0.5x | Grappling |
 | **Trailing Rope**| 0.3x | Rope |
+| **Glass Vial** | 0.4x | Potion Payload |
 
-**Hemorrhage**: Applies the **Bleed** status effect for 60s.
+**Hemorrhage**: Applies the **Bleed** status effect for 3 seconds (60 ticks).
 **Piercing**: Ignores a portion of the target's armor value.
 **Puller**: Pulls the entity hit toward the shooter.
 **Resonance**: Deals 30% of the initial damage after a delay of 1 second.
 **Distance**: For each block travelled, the arrow deals 1% more damage.
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
 **Rope**: If the arrow lands on the bottom of a block, it will place up to 20 rope blocks, allowing for easy vertical movement. Beware of the time, as it will only last 30 seconds. If broken, the rope won't drop itself.
+**Potion Payload**: Dip the empty Glass-Vial arrow in a Dipping Vat filled with any potion to tip it with that potion. On hit, the vial shatters and splashes the potion onto whatever it struck. See the [[Glass Vial Potion Arrows]] page for the full flow.
 
 ### 2. Arrow Shafts
 The shaft material defines the "Weight" of the arrow, affecting how much gravity and drag influence its flight.
@@ -84,7 +86,7 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 | **Spruce** | 1.1x  | 1x | None |
 | **Jungle** | 1x  | 1x | Bounce |
 | **Acacia** | 1x | 1x | Boost |
-| **Dark Oak** | 1x | 1.6x | Pierce |
+| **Dark Oak** | 1x | 1x | Pierce |
 | **Mangrove** | 1x | 1x | Slower |
 | **Cherry** | 1x | 1x  | Health Steal |
 | **Pale Oak** | 1x | 1x | Backstab |
@@ -93,8 +95,8 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 
 **Bounce**: Allows the arrow to bounce up to 3 times off a block. Each bounce has an 85% chance of happening.
 **Boost**: After 0.5s, the arrow receives a 40% speed boost.
-**Boost**: Has the Piercing enchant.
-**Slower**: Gives the enemy Slowness III for 80 seconds.
+**Pierce**: Has the Piercing enchant by default — passes through one entity before stopping.
+**Slower**: Gives the enemy Slowness III for 4 seconds (80 ticks).
 **Health Steal**: Gives the shooter 1 heart back if the arrow hits an entity.
 **Backstab**: If shot from behind, the enemy receives 40% more damage.
 **Executioner**: If the enemy is below 50% health, the arrows deals 50% more damage.

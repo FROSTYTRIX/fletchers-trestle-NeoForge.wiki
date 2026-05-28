@@ -12,8 +12,12 @@
 ### 🏹 Modular Equipment
 * [[Modular Bows]]
 * [[Modular Arrows]]
+* [[Glass Vial Potion Arrows]]
 * [[The Quiver]]
 * [[Modular Crossbows]]
+
+### 🪶 Companions
+* [[Eagles]] *(WIP)*
 
 ### 📜 Reference
 * [[Materials & Stats]]
@@ -23,5 +27,6 @@
 
 ### 🛠️ Technical Info
 * [[Configuration]]
-* [[Developer API & Tags]]
 * [[Compatibility]]
+* [[Developer API & Tags]]
+* [[Modpack Integration]]

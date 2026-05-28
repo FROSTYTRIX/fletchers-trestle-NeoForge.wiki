@@ -21,6 +21,13 @@ Mix and match **Risers**, **Limbs**, and **Strings** to create a weapon tailored
 * [Modular Bows](Modular-Bows)
 * [Modular Crossbows](Modular-Crossbows)
 * [Modular Arrows](Modular-Arrows)
+* [Glass-Vial Potion Arrows](Glass-Vial-Potion-Arrows) — *new in 2.0.0*
+
+#### 🪶 [Eagles](Eagles) — *new in 2.0.0, WIP*
+A new feathered companion that fetches your shot arrows and hunts at your command. Natural spawning disabled by default this release while the model is being finalised — the spawn egg and all gameplay still work.
 
 #### ✨ [Advanced Features](Enchantments)
 Discover unique enchantments like **Gale Force** and **Bioluminescence**, or learn how to manage the **Bleed** effect.
+
+#### 🧰 [Modpack Integration](Modpack-Integration) — *new in 2.0.0*
+The entire bow & arrow material system is now data-driven. Add custom limbs, risers, strings, arrow heads, shafts, and fletchings — with stats *and* behaviors — purely in JSON. No companion mod required.
