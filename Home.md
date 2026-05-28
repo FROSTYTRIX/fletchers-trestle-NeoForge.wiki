@@ -8,7 +8,7 @@ Fletcher's Trestle is a comprehensive overhaul of Minecraft's archery system, in
 New to the mod? Learn how to install it and find your first seeds.
 
 #### 🌿 [Resource Gathering](Flax-Farming)
-Everything starts with **Flax**. Learn how to cultivate it to create high-quality bowstrings.
+You could start with **Flax**. Learn how to cultivate it to create high-quality bowstrings.
 
 #### 🛠️ [The Crafting Process](Shaving-Horse)
 Master the art of fletching using custom workstations:
