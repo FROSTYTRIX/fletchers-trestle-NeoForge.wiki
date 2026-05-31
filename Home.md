@@ -26,6 +26,14 @@ Mix and match **Risers**, **Limbs**, and **Strings** to create a weapon tailored
 #### 🪶 [Eagles](Eagles) — *new in 2.0.0, WIP*
 A new feathered companion that fetches your shot arrows and hunts at your command. Natural spawning disabled by default this release while the model is being finalised — the spawn egg and all gameplay still work.
 
+#### 🎯 [The Marksmanship Update](Archery-Skills) — *new in 2.1.0*
+A whole progression layer for archers:
+* [Archery Skills](Archery-Skills) — earn XP from your shots and spend points on **Draw**, **Crit**, and **Aim** (press `K`).
+* [The Crossbow Bench](The-Crossbow-Bench) — assemble crossbows and fit **attachments** (Scope, Magazine).
+* [Marksmanship Advancements](Marksmanship-Advancements) — a dedicated advancement tree.
+* [The Fletcher's Guide](The-Fletcher's-Guide) — an in-game guidebook (craft a Book + Feather).
+* [Commands](Commands) — `/ft` give helpers, registry inspection, and archery tools.
+
 #### ✨ [Advanced Features](Enchantments)
 Discover unique enchantments like **Gale Force** and **Bioluminescence**, or learn how to manage the **Bleed** effect.
 

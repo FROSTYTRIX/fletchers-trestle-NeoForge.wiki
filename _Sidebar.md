@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Installation Guide]]
 * [[Your First Bow]]
+* [[The Fletcher's Guide]]
 
 ### 🪵 The Woodworking Pipeline
 * [[Flax Farming]]
@@ -15,6 +16,12 @@
 * [[Glass Vial Potion Arrows]]
 * [[The Quiver]]
 * [[Modular Crossbows]]
+* [[The Crossbow Bench]]
+
+### 🎯 Marksmanship *(2.1.0)*
+* [[Archery Skills]]
+* [[Marksmanship Advancements]]
+* [[The Fletcher's Guide]]
 
 ### 🪶 Companions
 * [[Eagles]] *(WIP)*
@@ -27,6 +34,7 @@
 
 ### 🛠️ Technical Info
 * [[Configuration]]
+* [[Commands]]
 * [[Compatibility]]
 * [[Developer API & Tags]]
 * [[Modpack Integration]]
