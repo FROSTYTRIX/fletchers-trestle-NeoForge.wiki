@@ -23,6 +23,9 @@
 * [[Marksmanship Advancements]]
 * [[The Fletcher's Guide]]
 
+### 🏕️ World
+* [[Structures]]
+
 ### 🪶 Companions
 * [[Eagles]] *(WIP)*
 

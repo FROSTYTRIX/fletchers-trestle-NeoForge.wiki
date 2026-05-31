@@ -34,6 +34,9 @@ A whole progression layer for archers:
 * [The Fletcher's Guide](The-Fletcher's-Guide) — an in-game guidebook (craft a Book + Feather).
 * [Commands](Commands) — `/ft` give helpers, registry inspection, and archery tools.
 
+#### 🏕️ [Structures](Structures)
+Stumble across a **Fletcher's Camp** in forests, taigas, plains, and meadows — an abandoned woodworking camp with the workstations and a supply chest.
+
 #### ✨ [Advanced Features](Enchantments)
 Discover unique enchantments like **Gale Force** and **Bioluminescence**, or learn how to manage the **Bleed** effect.
 
