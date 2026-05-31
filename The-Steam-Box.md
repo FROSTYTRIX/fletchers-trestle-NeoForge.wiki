@@ -6,7 +6,7 @@
 ### Crafting
 The Steam Box is crafted like this:
 
-| iron ingot   | iron ingot | iron ingot   |
+| iron bar   | iron bar | iron bar   |
 |--------------|------------|--------------|
 | copper ingot | bucket     | copper ingot |
 | planks       | planks     | planks       |
