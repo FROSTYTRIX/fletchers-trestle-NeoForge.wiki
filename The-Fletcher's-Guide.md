@@ -12,7 +12,7 @@ The guide has an enchantment glint and uses a book model. Right-click to open it
 The guide is organised into **chapters → sub-chapters → pages**, with crafting recipes and assembly examples drawn inline:
 
 * **Getting Started** — the basics and the crafting pipeline.
-* **Woodworking** — the [[The Shaving Horse|Shaving Horse]], [[The Steam Box|Steam Box]] and [[The Fletching Table|Fletching Table]], each with explanation + craft.
+* **Woodworking** — the [[Shaving Horse|The Shaving Horse]], [[Steam Box|The Steam Box]] and [[Fletching Table|The Fletching Table]], each with explanation + craft.
 * **Arrows** — Modular Arrows and Glass-Vial Potion Arrows, with example assemblies.
 * **Crossbow Bench** — assembling crossbows and fitting attachments.
 * **Archery Skills** — including a visual **skill-tree** page.
