@@ -1,25 +1,25 @@
 # The Fletcher's Guide
 
-> An in-game guidebook that walks you through the whole mod — no wiki tab-switching required. Introduced in the **2.1.0 Marksmanship** update.
+> An in-game guidebook that walks you through the whole mod — no wiki tab-switching required. It is powered by **[Patchouli](https://www.curseforge.com/minecraft/mc-mods/patchouli)**.
+
+## Requires Patchouli
+The guide is a **Patchouli** book, so Patchouli must be installed to use it. Patchouli is an **optional** dependency: if it isn't present, the guide item and its recipe simply don't appear — nothing else about the mod changes.
 
 ## Obtaining
 ### Crafting (shapeless)
 * **Book** + **Feather**
 
-The guide has an enchantment glint and uses a book model. Right-click to open it.
+*(The recipe only exists when Patchouli is installed.)* The guide has an enchantment glint and a book model. Right-click to open it.
 
 ## Contents
-The guide is organised into **chapters → sub-chapters → pages**, with crafting recipes and assembly examples drawn inline:
+The book is organised into categories, each with illustrated entries and inline crafting recipes:
 
-* **Getting Started** — the basics and the crafting pipeline.
-* **Woodworking** — the [[Shaving Horse|The Shaving Horse]], [[Steam Box|The Steam Box]] and [[Fletching Table|The Fletching Table]], each with explanation + craft.
-* **Arrows** — Modular Arrows and Glass-Vial Potion Arrows, with example assemblies.
-* **Crossbow Bench** — assembling crossbows and fitting attachments.
-* **Archery Skills** — including a visual **skill-tree** page.
-* **Eagles** — taming, fetch & hunt, perching, nests and the whistle.
-
-There's also an **Open Wiki** button that links here.
+* **Getting Started** — your first bow and the crafting pipeline.
+* **Woodworking Stations** — the [[Shaving Horse|The Shaving Horse]], the [[Steam Box|The Steam Box]], and [[Flax Farming]], each with its craft.
+* **Modular Equipment** — [[Modular Bows]], [[Modular Arrows]], [[Modular Crossbows]], and the [[Quiver|The Quiver]].
+* **Companions** — [[Eagles]], including a live rotating eagle render.
+* **Reference** — the full [[Materials & Stats]] tables, [[Enchantments]], and [[Archery Skills]].
 
 ## Tips
-* Recipes shown in the guide are pulled from the actual loaded recipes, so they stay correct even if a modpack tweaks them.
-* The skill-tree page mirrors the in-game skill screen (`K`).
+* Crafting recipes shown in the book are pulled from the actual loaded recipes, so they stay correct even if a modpack tweaks them.
+* The interactive skill tree still opens with its own keybind (`K`) — see [[Archery Skills]].
