@@ -66,6 +66,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 | **Weighted Hook**| 0.5x | Grappling |
 | **Trailing Rope**| 0.3x | Rope |
 | **Glass Vial** | 0.4x | Potion Payload |
+| **Black Hole** ⚠️ | — | Singularity (creative-only) |
 
 **Hemorrhage**: Applies the **Bleed** status effect for 3 seconds (60 ticks).
 **Piercing**: Ignores a portion of the target's armor value.
@@ -75,6 +76,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
 **Rope**: If the arrow lands on the bottom of a block, it will place up to 20 rope blocks, allowing for easy vertical movement. Beware of the time, as it will only last 30 seconds. If broken, the rope won't drop itself.
 **Potion Payload**: Dip the empty Glass-Vial arrow in a Dipping Vat filled with any potion to tip it with that potion. On hit, the vial shatters and splashes the potion onto whatever it struck. See the [[Glass Vial Potion Arrows]] page for the full flow.
+**Singularity** ⚠️ *(creative-only)*: Assembled with a **Barrier**, so it stays creative-only. On impact it spawns a black hole set piece that, over roughly 35 seconds, frictionlessly drags in and devours everything nearby — blocks (including block entities like chests), dropped items, and mobs — carving an expanding crater. Crossing the event horizon is instant death.
 
 ### 2. Arrow Shafts
 The shaft material defines the "Weight" of the arrow, affecting how much gravity and drag influence its flight.
@@ -113,8 +115,10 @@ Fletchings control the arrow's "Drag" (how fast it slows down in the air) and it
 | **Serrated** | 1x | Homing |
 | **Bound** | 1x | Recovery |
 | **Vex** | 1x | Ghostly |
+| **Coloured Feathers** (Red, Blue, Green, Cyan, Light Gray, Brown) | 1.0x | None |
 
 
 **Homing**: Will (partially) home toward the aimed entity.
 **Recovery**: When the arrow hits an entity, it has a 25% chance of dropping instead of disappearing.
-**Ghostly**: Passes through the first block it's supposed to hit 
+**Ghostly**: Passes through the first block it's supposed to hit
+**Coloured Feathers**: Cosmetic variants of the plain feather — identical accuracy, they just tint the fletching on the finished arrow. The five bright colours drop from the matching **parrot** variants (red, blue, green, cyan, light gray); **brown** drops from **eagles**.
