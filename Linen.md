@@ -52,5 +52,6 @@ See [[Villager Trades]] for the full list.
 Linen lives in its own **Fletcher's Trestle: Decorations** creative tab, so the 68 linen blocks don't bury the archery gear.
 
 ## See also
+* [[The Weapon Rack]]: hang your bow on a linen wall
 * [[Flax Farming]]: growing and finding flax
 * [[Villager Trades]]

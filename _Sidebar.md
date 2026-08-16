@@ -25,6 +25,7 @@
 
 ### 🧵 Decoration
 * [[Linen]]
+* [[The Weapon Rack]]
 
 ### 🏕️ World
 * [[Structures]]
