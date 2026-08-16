@@ -35,7 +35,7 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 
 **Punch**: Has Punch I enchant by default
 **Agility**: Allows the player to walk normally while drawing their bow. (no speed debuff)
-**Speedy**: Gives the player Speed II after shooting (30 ticks = 1.5 seconds — short).
+**Speedy**: Gives the player Speed II after shooting (30 ticks = 1.5 seconds, so quite short).
 **Amphibious**: Lowers drag while the arrow is underwater.
 **Slow Fall**: While the player draws/aims mid-air, he is given the slow-falling effect.
 **Ignited**: Bow has Flame enchant by default
@@ -49,7 +49,7 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 | **High Tension**| 1.4x | 2 | None |
 
 **Shaky**: If the draw is held for too long, the player gets shaky aim.
-**Flax** is farmable and fully renewable, so it trades raw power (and that shaky overdraw) for convenience — grow it by the stack instead of hunting spiders.
+**Flax** is farmable and fully renewable, so it trades raw power (and that shaky overdraw) for convenience: grow it by the stack instead of hunting spiders.
 
 ## 🎯 Modular Arrow Components
 An arrow's flight path, damage, and utility are determined by the combination of its three parts.
@@ -67,7 +67,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 | **Weighted Hook**| 0.5x | Grappling |
 | **Trailing Rope**| 0.3x | Rope |
 | **Glass Vial** | 0.4x | Potion Payload |
-| **Black Hole** ⚠️ | — | Singularity (creative-only) |
+| **Black Hole** ⚠️ | - | Singularity (creative-only) |
 
 **Hemorrhage**: Applies the **Bleed** status effect for 3 seconds (60 ticks).
 **Piercing**: Ignores a portion of the target's armor value.
@@ -77,7 +77,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
 **Rope**: If the arrow lands on the bottom of a block, it will place up to 20 rope blocks, allowing for easy vertical movement. Beware of the time, as it will only last 30 seconds. If broken, the rope won't drop itself.
 **Potion Payload**: Dip the empty Glass-Vial arrow in a Dipping Vat filled with any potion to tip it with that potion. On hit, the vial shatters and splashes the potion onto whatever it struck. See the [[Glass Vial Potion Arrows]] page for the full flow.
-**Singularity** ⚠️ *(creative-only)*: Assembled with a **Barrier**, so it stays creative-only. On impact it spawns a black hole set piece that, over roughly 35 seconds, frictionlessly drags in and devours everything nearby — blocks (including block entities like chests), dropped items, and mobs — carving an expanding crater. Crossing the event horizon is instant death.
+**Singularity** ⚠️ *(creative-only)*: Assembled with a **Barrier**, so it stays creative-only. On impact it spawns a black hole set piece that, over roughly 35 seconds, frictionlessly drags in and devours everything nearby: blocks (including block entities like chests), dropped items, and mobs, carving an expanding crater. Crossing the event horizon is instant death.
 
 ### 2. Arrow Shafts
 The shaft material defines the "Weight" of the arrow, affecting how much gravity and drag influence its flight.
@@ -98,7 +98,7 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 
 **Bounce**: Allows the arrow to bounce up to 3 times off a block. Each bounce has an 85% chance of happening.
 **Boost**: After 0.5s, the arrow receives a 40% speed boost.
-**Pierce**: Has the Piercing enchant by default — passes through one entity before stopping.
+**Pierce**: Has the Piercing enchant by default: passes through one entity before stopping.
 **Slower**: Gives the enemy Slowness III for 4 seconds (80 ticks).
 **Health Steal**: Gives the shooter 1 heart back if the arrow hits an entity.
 **Backstab**: If shot from behind, the enemy receives 40% more damage.
@@ -122,4 +122,4 @@ Fletchings control the arrow's "Drag" (how fast it slows down in the air) and it
 **Homing**: Will (partially) home toward the aimed entity.
 **Recovery**: When the arrow hits an entity, it has a 25% chance of dropping instead of disappearing.
 **Ghostly**: Passes through the first block it's supposed to hit
-**Coloured Feathers**: Cosmetic variants of the plain feather — identical accuracy, they just tint the fletching on the finished arrow. The five bright colours drop from the matching **parrot** variants (red, blue, green, cyan, light gray); **brown** drops from **eagles**.
+**Coloured Feathers**: Cosmetic variants of the plain feather with identical accuracy; they just tint the fletching on the finished arrow. The five bright colours drop from the matching **parrot** variants (red, blue, green, cyan, light gray); **brown** drops from **eagles**.

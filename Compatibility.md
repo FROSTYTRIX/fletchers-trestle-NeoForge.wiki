@@ -1,6 +1,6 @@
 # Compatibility
 
-> Fletcher's Trestle ships optional integrations with several popular utility mods. Each one activates only when that mod is installed — no hard dependencies.
+> Fletcher's Trestle ships optional integrations with several popular utility mods. Each one activates only when that mod is installed: no hard dependencies.
 
 ## 🔍 Just Enough Items (JEI)
 JEI displays custom tabs for the mod-specific mechanics:
@@ -16,9 +16,9 @@ JEI displays custom tabs for the mod-specific mechanics:
 All three "what am I looking at" tooltip mods are supported. Pointing at a **Steam Box** shows:
 
 * its **water tank** and current **contents** (through each mod's built-in fluid/inventory providers), and
-* a **live status line**: *Steaming: 42%*, *Steaming paused — no heat below*, *Steaming paused — needs water*, or *Idle*.
+* a **live status line**: *Steaming: 42%*, *Steaming paused: no heat below*, *Steaming paused: needs water*, or *Idle*.
 
-These integrations are soft dependencies — install whichever you prefer (or none) and everything else works the same.
+These integrations are soft dependencies: install whichever you prefer (or none) and everything else works the same.
 
 ## 🔧 Tech & automation mods
 Because the **Steam Box** and **Dipping Vat** expose standard NeoForge capabilities, fluid pipes/pumps and item conduits from tech mods can interact with them directly:

@@ -21,24 +21,24 @@ Mix and match **Risers**, **Limbs**, and **Strings** to create a weapon tailored
 * [Modular Bows](Modular-Bows)
 * [Modular Crossbows](Modular-Crossbows)
 * [Modular Arrows](Modular-Arrows)
-* [Glass-Vial Potion Arrows](Glass-Vial-Potion-Arrows) — *new in 2.0.0*
+* [Glass-Vial Potion Arrows](Glass-Vial-Potion-Arrows): *new in 2.0.0*
 
-#### 🪶 [Eagles](Eagles) — *new in 2.0.0, WIP*
-A new feathered companion that fetches your shot arrows and hunts at your command. Natural spawning disabled by default this release while the model is being finalised — the spawn egg and all gameplay still work.
+#### 🪶 [Eagles](Eagles): *new in 2.0.0, WIP*
+A new feathered companion that fetches your shot arrows and hunts at your command. Natural spawning disabled by default this release while the model is being finalised: the spawn egg and all gameplay still work.
 
-#### 🎯 [The Marksmanship Update](Archery-Skills) — *new in 2.1.0*
+#### 🎯 [The Marksmanship Update](Archery-Skills): *new in 2.1.0*
 A whole progression layer for archers:
-* [Archery Skills](Archery-Skills) — earn XP from your shots and spend points on **Draw**, **Crit**, and **Aim** (press `K`).
-* [The Crossbow Bench](The-Crossbow-Bench) — assemble crossbows and fit **attachments** (Scope, Magazine).
-* [Marksmanship Advancements](Marksmanship-Advancements) — a dedicated advancement tree.
-* [The Fletcher's Guide](The-Fletcher's-Guide) — an in-game guidebook (craft a Book + Feather).
-* [Commands](Commands) — `/ft` give helpers, registry inspection, and archery tools.
+* [Archery Skills](Archery-Skills): earn XP from your shots and spend points on **Draw**, **Crit**, and **Aim** (press `K`).
+* [The Crossbow Bench](The-Crossbow-Bench): assemble crossbows and fit **attachments** (Scope, Magazine).
+* [Marksmanship Advancements](Marksmanship-Advancements): a dedicated advancement tree.
+* [The Fletcher's Guide](The-Fletcher's-Guide): an in-game guidebook (craft a Book + Feather).
+* [Commands](Commands): `/ft` give helpers, registry inspection, and archery tools.
 
 #### 🏕️ [Structures](Structures)
-Stumble across a **Fletcher's Camp** in forests, taigas, plains, and meadows — an abandoned woodworking camp with the workstations and a supply chest.
+Stumble across a **Fletcher's Camp** in forests, taigas, plains, and meadows: an abandoned woodworking camp with the workstations and a supply chest.
 
 #### ✨ [Advanced Features](Enchantments)
 Discover unique enchantments like **Gale Force** and **Bioluminescence**, or learn how to manage the **Bleed** effect.
 
-#### 🧰 [Modpack Integration](Modpack-Integration) — *new in 2.0.0*
-The entire bow & arrow material system is now data-driven. Add custom limbs, risers, strings, arrow heads, shafts, and fletchings — with stats *and* behaviors — purely in JSON. No companion mod required.
+#### 🧰 [Modpack Integration](Modpack-Integration): *new in 2.0.0*
+The entire bow & arrow material system is now data-driven. Add custom limbs, risers, strings, arrow heads, shafts, and fletchings, with stats *and* behaviors: purely in JSON. No companion mod required.

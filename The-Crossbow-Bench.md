@@ -13,12 +13,12 @@
 ## Slots
 The bench has three slots:
 
-1. **Input** — a **Modular Bow** (or a finished crossbow to take apart).
-2. **Attachment** — an optional attachment (e.g. a Scope or Magazine).
-3. **Trigger** — a **Mechanical Trigger**.
+1. **Input**: a **Modular Bow** (or a finished crossbow to take apart).
+2. **Attachment**: an optional attachment (e.g. a Scope or Magazine).
+3. **Trigger**: a **Mechanical Trigger**.
 
 ## How it works
-A "fitting" model — nothing is ever consumed or duplicated:
+A "fitting" model: nothing is ever consumed or duplicated:
 
 * **Bow + Trigger → Crossbow.** Place a Modular Bow and a Mechanical Trigger to assemble a Modular Crossbow.
 * **Place a crossbow back in** and it unpacks into its parts, so you can swap pieces.
@@ -41,8 +41,8 @@ Attachments are **data-driven** (`crossbow_attachment` datapack registry), so mo
 | iron ingot | iron ingot| iron ingot |
 
 ### Attachment types
-* **Optic** — sights/zoom (one optic at a time).
-* **Mechanism** — changes the firing/reload behaviour (one mechanism at a time).
+* **Optic**: sights/zoom (one optic at a time).
+* **Mechanism**: changes the firing/reload behaviour (one mechanism at a time).
 
 Each attachment definition can set stats such as `zoom`, `sway_multiplier`, `inaccuracy_multiplier`, `reload_multiplier`, and `magazine_size`. See [[Developer API & Tags]] for the JSON format.
 

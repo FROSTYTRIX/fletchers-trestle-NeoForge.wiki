@@ -16,10 +16,10 @@ Place these in the Crossbow Bench:
 Adding the trigger turns the bow into a crossbow; removing it again reverts it to the bow. The crossbow always carries its own parts, so you never lose components.
 
 ## Attachments
-The Crossbow Bench has a dedicated attachment slot. Fitted attachments change how the crossbow behaves — see [[The Crossbow Bench]] for the full list. Built-in options:
+The Crossbow Bench has a dedicated attachment slot. Fitted attachments change how the crossbow behaves: see [[The Crossbow Bench]] for the full list. Built-in options:
 
-* **Scope** (Spyglass) — an *optic* that lets you zoom/aim down sights. Toggle the scope in-game with `V` (default).
-* **Magazine** — a *mechanism* that loads multiple bolts and fires them one per click, at the cost of a longer reload.
+* **Scope** (Spyglass): an *optic* that lets you zoom/aim down sights. Toggle the scope in-game with `V` (default).
+* **Magazine**: a *mechanism* that loads multiple bolts and fires them one per click, at the cost of a longer reload.
 
 ## Mechanics
 * **Ammunition:** Compatible with standard arrows, fireworks, and **Modular Arrows**.

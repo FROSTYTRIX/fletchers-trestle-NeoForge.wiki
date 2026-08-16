@@ -1,6 +1,6 @@
 # Linen
 
-> Woven from **Flax String**, linen is the decorative side of the flax you already farm for bowstrings — a wool-like textile block that comes in every colour, with a full set of building shapes.
+> Woven from **Flax String**, linen is the decorative side of the flax you already farm for bowstrings: a wool-like textile block that comes in every colour, with a full set of building shapes.
 
 ## 🧵 Crafting
 
@@ -17,7 +17,7 @@ Every colour has the same four shapes, so anything you can build with wool you c
 
 **8x Linen + 1x Dye → 8x dyed Linen.**
 
-The recipe accepts the `fletcherstrestle:linen` tag rather than a specific block, so you can **re-dye any colour** — a wrong shade isn't wasted, just dye it again.
+The recipe accepts the `fletcherstrestle:linen` tag rather than a specific block, so you can **re-dye any colour**: a wrong shade isn't wasted, just dye it again.
 
 All 16 vanilla colours are available, plus the natural undyed linen: 17 variants in total. Each has its **own texture** rather than a tint, so the colours read as distinct fabrics.
 
@@ -52,5 +52,5 @@ See [[Villager Trades]] for the full list.
 Linen lives in its own **Fletcher's Trestle: Decorations** creative tab, so the 68 linen blocks don't bury the archery gear.
 
 ## See also
-* [[Flax Farming]] — growing and finding flax
+* [[Flax Farming]]: growing and finding flax
 * [[Villager Trades]]

@@ -4,7 +4,7 @@
 > integrate with Fletcher's Trestle.
 
 As of 2.0.0, **the bow and arrow material system is fully data-driven**
-— modpack makers can add new materials in JSON without writing any
+modpack makers can add new materials in JSON without writing any
 Java. See the [[Modpack Integration]] page (or
 [`MODPACK_INTEGRATION.md`](https://github.com/FROSTYTRIX/fletchers-trestle-NeoForge/blob/main/MODPACK_INTEGRATION.md)
 in the source) for the full reference.
@@ -36,14 +36,14 @@ from that input.
 
 Six datapack registries hold material definitions:
 
-* `fletcherstrestle:bow_limb` — at `data/<pack>/fletcherstrestle/bow_limb/<id>.json`
-* `fletcherstrestle:bow_riser` — at `data/<pack>/fletcherstrestle/bow_riser/<id>.json`
-* `fletcherstrestle:bow_string` — at `data/<pack>/fletcherstrestle/bow_string/<id>.json`
-* `fletcherstrestle:arrow_head` — at `data/<pack>/fletcherstrestle/arrow_head/<id>.json`
-* `fletcherstrestle:arrow_shaft` — at `data/<pack>/fletcherstrestle/arrow_shaft/<id>.json`
-* `fletcherstrestle:arrow_fletching` — at `data/<pack>/fletcherstrestle/arrow_fletching/<id>.json`
+* `fletcherstrestle:bow_limb`: at `data/<pack>/fletcherstrestle/bow_limb/<id>.json`
+* `fletcherstrestle:bow_riser`: at `data/<pack>/fletcherstrestle/bow_riser/<id>.json`
+* `fletcherstrestle:bow_string`: at `data/<pack>/fletcherstrestle/bow_string/<id>.json`
+* `fletcherstrestle:arrow_head`: at `data/<pack>/fletcherstrestle/arrow_head/<id>.json`
+* `fletcherstrestle:arrow_shaft`: at `data/<pack>/fletcherstrestle/arrow_shaft/<id>.json`
+* `fletcherstrestle:arrow_fletching`: at `data/<pack>/fletcherstrestle/arrow_fletching/<id>.json`
 
-All six are **synced to clients** — modpacks must ship the datapack
+All six are **synced to clients**: modpacks must ship the datapack
 on both server and client.
 
 Schema for each JSON: ingredient + stats + optional texture override +
@@ -57,9 +57,9 @@ optional list of behaviors (effects). Full schemas in
 The mod uses custom **Data Components** to store assembly information
 on items:
 
-* `fletcherstrestle:bow_assembly` — stores limb, riser, and string ids
+* `fletcherstrestle:bow_assembly`: stores limb, riser, and string ids
   plus a tuning float on a modular bow / crossbow.
-* `fletcherstrestle:arrow_assembly` — stores head, shaft, and fletching
+* `fletcherstrestle:arrow_assembly`: stores head, shaft, and fletching
   ids on a modular arrow.
 
 Material ids in these components are stored as **namespaced
@@ -69,10 +69,10 @@ display-form strings (`"Dark Oak"`, `"High Tension"`) resolve through
 a three-tier fallback for backward compatibility.
 
 Other components used:
-* `fletcherstrestle:quiver_selected_slot` — int, current selected
+* `fletcherstrestle:quiver_selected_slot`: int, current selected
   ammo slot on a quiver.
-* `fletcherstrestle:max_quiver_slots` — int, capacity of a quiver.
-* `fletcherstrestle:bound_eagle` — UUID, eagle bound to an
+* `fletcherstrestle:max_quiver_slots`: int, capacity of a quiver.
+* `fletcherstrestle:bound_eagle`: UUID, eagle bound to an
   Eagle Whistle.
 
 ---
@@ -94,7 +94,7 @@ public static final Supplier<MaterialEffectType<MyCustomEffect>> MY_EFFECT =
 ```
 
 `MyCustomEffect` implements `MaterialEffect` and overrides whichever
-lifecycle hooks it cares about (seven hooks total — see
+lifecycle hooks it cares about (seven hooks total: see
 [[Modpack Integration]]).
 
 ---
@@ -123,16 +123,16 @@ Material JSON references it as
 
 A handful of head behaviors are still Java-side (they need stateful
 coordination with the arrow's tick loop that the effect hooks can't
-express cleanly yet). The id strings below are reserved — a modpack
+express cleanly yet). The id strings below are reserved: a modpack
 can add a material with these ids, but the specific behavior will
 *only* fire if the stored id matches the built-in:
 
-- `glass_vial` (head) — potion splash
-- `resonance_tip` (head) — delayed echo damage
-- `weighted_hook` (head) — block-stick + shooter pull
-- `trailing_rope` (head) — drops block chain downward
-- `vex` (fletching) — phases through one block of cover
-- `flax` (string) — aim jitter on overdraw
+- `glass_vial` (head): potion splash
+- `resonance_tip` (head): delayed echo damage
+- `weighted_hook` (head): block-stick + shooter pull
+- `trailing_rope` (head): drops block chain downward
+- `vex` (fletching): phases through one block of cover
+- `flax` (string): aim jitter on overdraw
 
 Future API extensions may lift these into the effect system too.
 Until then, treat them as reserved.

@@ -10,22 +10,22 @@
 
 ### Client (local UI only)
 
-* **Quiver HUD Position** (`quiver_hud_x`, `quiver_hud_y`) — adjust
+* **Quiver HUD Position** (`quiver_hud_x`, `quiver_hud_y`): adjust
   the X and Y coordinates of the Quiver ammo overlay on your screen.
 
 ### Server (synced & locked to server)
 
 #### Tuning minigame difficulty
 
-* `cursor_speed` (default `0.02`) — speed of the cursor.
-* `punish_multiplier` (default `3.0`) — penalty multiplier for
+* `cursor_speed` (default `0.02`): speed of the cursor.
+* `punish_multiplier` (default `3.0`): penalty multiplier for
   missing the sweet spot.
-* `minimum_score` (default `0.2`) — minimum quality score on a total
+* `minimum_score` (default `0.2`): minimum quality score on a total
   miss.
 
 #### Eagles
 
-* `natural_spawning` (default `false` in 2.0.0) — master toggle for
+* `natural_spawning` (default `false` in 2.0.0): master toggle for
   natural eagle spawning (mountain-biome spawn pool + nest worldgen
   feature). Disabled by default while the eagle model is WIP.
   The spawn-egg item works regardless.

@@ -6,7 +6,7 @@
 
 > ⚠️ **2.0.0 ships with eagle natural spawning DISABLED by default**
 > while the eagle model is still being finalised. The spawn egg works,
-> the tame/fetch/hunt/whistle/perch/nest systems are all live —
+> the tame/fetch/hunt/whistle/perch/nest systems are all live,
 > only the worldgen path is gated. See [Enabling wild
 > spawning](#enabling-wild-spawning) at the bottom of this page.
 
@@ -17,7 +17,7 @@
 ### Spawn Egg (creative / pre-release)
 
 `[WIP] Eagle Spawn Egg` is available in the creative tab. The `[WIP]`
-prefix flags that the model is still placeholder — gameplay works,
+prefix flags that the model is still placeholder: gameplay works,
 visuals are pending.
 
 ### Wild eagles (disabled by default in 2.0.0)
@@ -47,7 +47,7 @@ returns them to your inventory.
   via the eagle's interaction menu).
 - The eagle's "beak inventory" holds up to **16 arrows of mixed
   types** before it has to come back to drop them off.
-- Has a built-in unstuck guard — if the eagle's pathing or busy state
+- Has a built-in unstuck guard: if the eagle's pathing or busy state
   gets confused, it resets cleanly instead of standing frozen.
 
 ---
@@ -70,9 +70,9 @@ you stop aiming.
 
 A craftable utility item for remote control of your eagles.
 
-- **Bound mode** — sneak-right-click an eagle to bind the whistle to
+- **Bound mode**: sneak-right-click an eagle to bind the whistle to
   that specific eagle. The whistle now controls *only* that eagle.
-- **Open mode** — leave the whistle unbound. It addresses any tamed
+- **Open mode**: leave the whistle unbound. It addresses any tamed
   eagle of yours within range.
 
 Right-click in air to summon. Sneak-right-click on the ground to

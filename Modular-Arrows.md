@@ -7,7 +7,7 @@ Modular Arrows are crafted at the **Fletching Table** using the **second tab (Pr
 
 ### Required Components
 Each arrow is composed of three parts:
-* **Head:** Flint, Iron Ingot, Iron Nugget, Gold Ingot, Copper Ingot, Echo Shard, Weighted Hook, Trailing Rope, **Glass Bottle** (Glass-Vial — new in 2.0.0).
+* **Head:** Flint, Iron Ingot, Iron Nugget, Gold Ingot, Copper Ingot, Echo Shard, Weighted Hook, Trailing Rope, **Glass Bottle** (Glass-Vial: new in 2.0.0).
 * **Shaft:** Rough Limb of any wood type.
 * **Fletching:** Feather, Leather, Phantom Membrane, Flint, String, Vex Smithing Template.
 

@@ -8,7 +8,7 @@
    using a `Glass Bottle` in the head slot, any shaft, any fletching.
 2. **Fill the Dipping Vat** with any potion (right-click the vat with
    a potion bottle). The vat accepts any vanilla or modded potion.
-3. **Dip the Glass-Vial arrow** in the filled vat — sneak-right-click
+3. **Dip the Glass-Vial arrow** in the filled vat: sneak-right-click
    the vat while holding the arrow. The arrow comes out tipped with
    that potion.
 
@@ -23,10 +23,10 @@ When a Glass-Vial arrow hits anything:
 - The stored potion **splashes** onto whatever it struck.
 - The effect intensity scales by distance from impact, identical to
   vanilla splash potions.
-- The arrow consumes itself — Glass-Vial arrows are single-use.
+- The arrow consumes itself: Glass-Vial arrows are single-use.
 
 Because the payload is the potion, Glass-Vial arrows do **0.4× base
-damage** — they're a delivery system, not a damage type.
+damage**: they're a delivery system, not a damage type.
 
 ## Stat summary
 
@@ -47,7 +47,7 @@ recipe directly.
 Glass-Vial is a *head*, so you can combine it with any modular
 shaft + fletching. Shaft and fletching effects still apply on hit
 (e.g. cherry shaft heals the shooter, serrated fletching homes
-toward targets) — only the head's "potion splash" replaces the
+toward targets): only the head's "potion splash" replaces the
 normal head behavior.
 
 Stacking with shaft effects like Cherry's heal is a powerful combo:

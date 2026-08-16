@@ -37,5 +37,5 @@ These read the live, datapack-driven registries, so they reflect anything a modp
 `/archery …` is also registered as a top-level alias for the same sub-commands.
 
 ## See also
-* [[Archery Skills]] — the progression system these commands manage.
-* [[Modpack Integration]] — adding your own materials and attachments.
+* [[Archery Skills]]: the progression system these commands manage.
+* [[Modpack Integration]]: adding your own materials and attachments.

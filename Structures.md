@@ -3,7 +3,7 @@
 > Hand-built structures that generate in the world, giving the mod a footprint beyond the crafting bench.
 
 ## Fletcher's Camp
-A small, abandoned woodworking camp — a fletcher's outdoor workshop left to the wilds. It features the mod's workstations in situ and a supply chest, making it a handy early-game find.
+A small, abandoned woodworking camp: a fletcher's outdoor workshop left to the wilds. It features the mod's workstations in situ and a supply chest, making it a handy early-game find.
 
 ### Where it generates
 Fletcher's Camp appears on the surface of these biomes:
@@ -13,7 +13,7 @@ Fletcher's Camp appears on the surface of these biomes:
 * Plains & Sunflower Plains
 * Meadows
 
-It uses random spread placement with **spacing 28 / separation 9**, so it's roughly as common as a village — common enough to stumble across, spread out enough to feel like a find.
+It uses random spread placement with **spacing 28 / separation 9**, so it's roughly as common as a village: common enough to stumble across, spread out enough to feel like a find.
 
 ### What's inside
 The camp's chest rolls from a loot table tuned for a fletcher just getting started:

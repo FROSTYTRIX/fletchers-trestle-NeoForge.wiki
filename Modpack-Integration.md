@@ -2,7 +2,7 @@
 
 > 2.0.0 makes the entire bow & arrow material system **data-driven**.
 > Modpack makers can add new bow limbs, risers, strings, arrow heads,
-> shafts, and fletchings — with their own stats *and* behaviors —
+> shafts, and fletchings, with their own stats *and* behaviors,
 > purely in JSON. No companion mod required.
 
 The canonical reference is
@@ -41,11 +41,11 @@ Each JSON has the same shape:
 }
 ```
 
-- **`ingredient`** — full vanilla `Ingredient` codec (item, tag, or list).
-- **`stats`** — typed per part. Schemas in MODPACK_INTEGRATION.md.
-- **`texture`** — optional override; falls back to a conventional path
+- **`ingredient`**: full vanilla `Ingredient` codec (item, tag, or list).
+- **`stats`**: typed per part. Schemas in MODPACK_INTEGRATION.md.
+- **`texture`**: optional override; falls back to a conventional path
   in the material's own namespace.
-- **`effects`** — optional list of declarative behaviors.
+- **`effects`**: optional list of declarative behaviors.
 
 ---
 
@@ -56,40 +56,40 @@ Each JSON has the same shape:
 **On-hit damage modifiers** (run BEFORE damage applies, on
 head/shaft/fletching defs):
 
-- `damage_multiplier` — flat scale
-- `damage_multiplier_if_target_below_health` — executioner (crimson shaft)
-- `damage_multiplier_on_backstab` — pale_oak shaft
-- `damage_multiplier_by_distance` — weighted_blunt head
-- `damage_multiplier_if_target_armored` — bodkin_point head
-- `pierce_level` — dark_oak shaft
+- `damage_multiplier`: flat scale
+- `damage_multiplier_if_target_below_health`: executioner (crimson shaft)
+- `damage_multiplier_on_backstab`: pale_oak shaft
+- `damage_multiplier_by_distance`: weighted_blunt head
+- `damage_multiplier_if_target_armored`: bodkin_point head
+- `pierce_level`: dark_oak shaft
 
 **On-hit side effects** (after damage, on head/shaft/fletching):
 
-- `apply_effect` — broadhead bleed, mangrove slowness
-- `heal_shooter` — cherry shaft
-- `pull_target_to_shooter` — barbed_tip head
-- `teleport_swap_with_target` — warped shaft
-- `drop_self_on_hit` — bound fletching
+- `apply_effect`: broadhead bleed, mangrove slowness
+- `heal_shooter`: cherry shaft
+- `pull_target_to_shooter`: barbed_tip head
+- `teleport_swap_with_target`: warped shaft
+- `drop_self_on_hit`: bound fletching
 
 **Tick-time** (every tick in flight, on head/shaft/fletching):
 
-- `set_velocity_multiplier_at_tick` — acacia shaft mid-flight boost
-- `subtle_homing` — serrated fletching magnetism
+- `set_velocity_multiplier_at_tick`: acacia shaft mid-flight boost
+- `subtle_homing`: serrated fletching magnetism
 
 **Block-hit** (on head/shaft/fletching):
 
-- `bounce_on_block` — jungle shaft ricochet
+- `bounce_on_block`: jungle shaft ricochet
 
 **Bow / crossbow release** (on limb/riser/string):
 
-- `ignite_arrow` — crimson limb
-- `set_arrow_no_gravity` — warped limb
-- `set_arrow_flag` — spruce punch, copper conductive
-- `apply_effect_to_shooter` — acacia limb speed buff
+- `ignite_arrow`: crimson limb
+- `set_arrow_no_gravity`: warped limb
+- `set_arrow_flag`: spruce punch, copper conductive
+- `apply_effect_to_shooter`: acacia limb speed buff
 
 **Scripted escape hatch** (any def):
 
-- `scripted_callback` — invokes a Java-side handler registered by id;
+- `scripted_callback`: invokes a Java-side handler registered by id;
   KubeJS scripts or companion mods register the handler.
 
 The full parameter list for each is in
@@ -176,16 +176,16 @@ parsing. Pack JSONs then reference `"type": "mypack:my_effect"`.
 
 Five head behaviors retain their Java-side logic because they need
 stateful coordination with the arrow's tick loop that the simple
-effect hooks can't express cleanly. They're still reachable — a
+effect hooks can't express cleanly. They're still reachable: a
 modpack can add new materials with the same id and the behavior
-will fire — but the *id strings* below are reserved keywords:
+will fire, but the *id strings* below are reserved keywords:
 
-- `glass_vial` — potion splash on impact
-- `resonance_tip` — delayed echo damage
-- `weighted_hook` — hook + pull-the-shooter grapple
-- `trailing_rope` — drops a block chain downward from impact
-- `vex` (fletching) — phases through one block of cover
-- `flax` (string) — aim jitter on overdraw
+- `glass_vial`: potion splash on impact
+- `resonance_tip`: delayed echo damage
+- `weighted_hook`: hook + pull-the-shooter grapple
+- `trailing_rope`: drops a block chain downward from impact
+- `vex` (fletching): phases through one block of cover
+- `flax` (string): aim jitter on overdraw
 
 ---
 
