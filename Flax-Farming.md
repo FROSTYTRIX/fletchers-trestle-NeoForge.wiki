@@ -14,14 +14,16 @@ You don't have to farm flax to get started — it turns up in chests, including 
 
 | Chest | Flax String | Flax | Flax Seeds |
 | :--- | :--- | :--- | :--- |
-| Village — Fletcher | 60% | 45% | — |
-| Village — Shepherd | 40% | 50% | — |
-| Village — Plains / Savanna / Taiga house | — | 35% | 40% |
-| Village — Desert house | — | 35% | 40% |
-| Village — Snowy house | — | — | 40% |
-| Village — Temple | — | — | 30% |
-| Shipwreck supply | 25% | 35% | — |
-| Pillager outpost | 30% | — | 30% |
+| Village — Fletcher | 85% *(2–5)* | 75% *(3–6)* | — |
+| Village — Shepherd | 65% *(2–4)* | 80% *(4–8)* | — |
+| Village — Plains / Savanna / Taiga house | — | 60% *(2–5)* | 65% *(2–5)* |
+| Village — Desert house | — | 60% *(2–5)* | 65% *(2–5)* |
+| Village — Snowy house | — | — | 65% *(2–5)* |
+| Village — Temple | — | — | 50% *(1–4)* |
+| Shipwreck supply | 50% *(1–4)* | 60% *(2–6)* | — |
+| Pillager outpost | 55% *(1–3)* | — | 55% *(1–4)* |
+
+A **fletcher's chest** is the jackpot — it almost always holds enough Flax String to immediately string a bow.
 
 > [!NOTE]
 > Chest loot is rolled the **first time a chest is opened**. Chests you had already looted before installing/updating won't contain flax.
