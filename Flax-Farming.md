@@ -1,6 +1,6 @@
 # Flax Farming
 
-> Flax is cultivated to produce **Flax String**, a superior alternative to standard spider silk for modular bow construction.
+> Flax is cultivated to produce **Flax String**, a farmable, fully renewable alternative to spider silk for modular bow construction — cheaper to get, but weaker to shoot (0.85x velocity, and a shaky overdraw).
 
 ## 🌿 Obtaining Seeds
 **Flax Seeds** can be found by breaking standard wilderness vegetation (with the same drop rate as wheat seeds):

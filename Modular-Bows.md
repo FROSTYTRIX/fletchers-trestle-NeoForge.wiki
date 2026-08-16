@@ -15,7 +15,7 @@ To craft a bow, you must have the following:
 The performance of your bow is dictated by its parts:
 * **Risers:** Wood is lightweight but fragile. Copper and Iron Risers offer significantly greater durability and include modifiers.
 * **Limbs:** The type of wood used for your Pliable Limbs determines the base draw speed and power of the weapon.
-* **Strings:** High Tension Strings require metal risers and provide much faster projectile velocities.
+* **Strings:** High Tension Strings require metal risers and shoot faster (1.4x), at the cost of 2 durability per shot. Flax String is the renewable budget option — easy to farm, but the slowest (0.85x) and shaky if you overdraw.
 To learn the modifiers and different values, check the [[Materials & Stats]] page.
 
 ## Tuning

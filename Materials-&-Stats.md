@@ -45,10 +45,11 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 | String | Velocity Mult | Durability Cost | Modifiers |
 | :--- | :--- | :--- | :--- |
 | **Spider String** | 1.0x | 1 | None |
-| **Flax String** | 1.3x | 1 | Shaky |
-| **High Tension**| 1.8x | 2 | None |
+| **Flax String** | 0.85x | 1 | Shaky |
+| **High Tension**| 1.4x | 2 | None |
 
 **Shaky**: If the draw is held for too long, the player gets shaky aim.
+**Flax** is farmable and fully renewable, so it trades raw power (and that shaky overdraw) for convenience — grow it by the stack instead of hunting spiders.
 
 ## 🎯 Modular Arrow Components
 An arrow's flight path, damage, and utility are determined by the combination of its three parts.
