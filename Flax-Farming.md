@@ -9,6 +9,15 @@
 * Ferns
 * Large Ferns
 
+### 🏘️ Village Chests
+Villagers keep flax too, so a village can start you off without waiting on a seed drop:
+
+| Chest | Contents | Chance |
+| :--- | :--- | :--- |
+| Fletcher | Flax String | 60% |
+| Shepherd | Flax String | 40% |
+| Plains / Savanna / Taiga house | Flax Seeds | 40% |
+
 ## 🚜 Cultivation
 1. **Planting:** Right-click **Flax Seeds** on tilled Farmland.
 2. **Growth:** Flax grows through 9 distinct stages (0–8). It requires adequate light, a nearby water source, and 2 blocks of air above the farmland to progress efficiently.
