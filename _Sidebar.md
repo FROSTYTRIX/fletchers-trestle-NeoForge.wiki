@@ -25,6 +25,7 @@
 
 ### 🏕️ World
 * [[Structures]]
+* [[Villager Trades]]
 
 ### 🪶 Companions
 * [[Eagles]] *(WIP)*

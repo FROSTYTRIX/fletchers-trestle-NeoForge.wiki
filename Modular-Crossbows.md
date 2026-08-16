@@ -5,6 +5,9 @@
 ## Assembly
 Modular Crossbows are assembled at the **[[Crossbow Bench|The Crossbow Bench]]** (the old Smithing Table recipe has been removed).
 
+> [!TIP]
+> A Fletcher villager also sells assembled modular crossbows (Journeyman), and enchanted ones at Master. See [[Villager Trades]].
+
 ### Required Components
 Place these in the Crossbow Bench:
 * **Modular Bow** (in the bow/input slot)

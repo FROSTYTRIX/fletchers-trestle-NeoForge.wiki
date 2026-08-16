@@ -9,14 +9,25 @@
 * Ferns
 * Large Ferns
 
-### 🏘️ Village Chests
-Villagers keep flax too, so a village can start you off without waiting on a seed drop — including ready-to-use **Flax String**:
+### 🏘️ Village & World Chests
+You don't have to farm flax to get started — it turns up in chests, including ready-to-use **Flax String**:
 
 | Chest | Flax String | Flax | Flax Seeds |
 | :--- | :--- | :--- | :--- |
-| Fletcher | 60% | 45% | — |
-| Shepherd | 40% | 50% | — |
-| Plains / Savanna / Taiga house | — | 35% | 40% |
+| Village — Fletcher | 60% | 45% | — |
+| Village — Shepherd | 40% | 50% | — |
+| Village — Plains / Savanna / Taiga house | — | 35% | 40% |
+| Village — Desert house | — | 35% | 40% |
+| Village — Snowy house | — | — | 40% |
+| Village — Temple | — | — | 30% |
+| Shipwreck supply | 25% | 35% | — |
+| Pillager outpost | 30% | — | 30% |
+
+> [!NOTE]
+> Chest loot is rolled the **first time a chest is opened**. Chests you had already looted before installing/updating won't contain flax.
+
+### 🤝 Villager Trades
+The **Fletcher** sells **Flax String**, and the **Shepherd** both sells and buys raw **Flax** — see [[Villager Trades]].
 
 ### 🏕️ Structures
 The **Fletcher's Camp** chest also stocks **Flax** and **Flax String** — see [[Structures]].

@@ -5,6 +5,9 @@
 ## Assembly
 Modular Bows must be assembled at a **Fletching Table** using the **first tab (Weaponry)**.
 
+> [!TIP]
+> You can also **buy one**: a Fletcher villager sells assembled modular bows (and enchanted ones at Expert), with randomised parts. See [[Villager Trades]].
+
 ### Required Components
 To craft a bow, you must have the following:
 * 2x Pliable Limbs (e.g., Pliable Oak Limbs)
