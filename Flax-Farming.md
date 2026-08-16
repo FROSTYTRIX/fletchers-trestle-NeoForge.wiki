@@ -50,3 +50,6 @@ Standard **Flax** fibers must be crafted into **Flax String** before they can be
 ## 💡 Farming Tips
 * **Bone Meal:** Bone meal can be used to accelerate the growth of Flax.
 * **Automation:** Since Flax is a standard crop, it is compatible with most automated farming methods provided by other mods.
+
+## 🧵 Beyond bowstrings
+Flax String also weaves into **[[Linen]]** — a dyeable decorative block family with stairs, slabs and carpets in all 17 colours.

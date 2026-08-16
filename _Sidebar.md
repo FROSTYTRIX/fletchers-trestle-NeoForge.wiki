@@ -23,6 +23,9 @@
 * [[Marksmanship Advancements]]
 * [[The Fletcher's Guide]]
 
+### 🧵 Decoration
+* [[Linen]]
+
 ### 🏕️ World
 * [[Structures]]
 * [[Villager Trades]]
