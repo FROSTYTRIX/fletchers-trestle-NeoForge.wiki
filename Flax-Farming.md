@@ -10,13 +10,16 @@
 * Large Ferns
 
 ### 🏘️ Village Chests
-Villagers keep flax too, so a village can start you off without waiting on a seed drop:
+Villagers keep flax too, so a village can start you off without waiting on a seed drop — including ready-to-use **Flax String**:
 
-| Chest | Contents | Chance |
-| :--- | :--- | :--- |
-| Fletcher | Flax String | 60% |
-| Shepherd | Flax String | 40% |
-| Plains / Savanna / Taiga house | Flax Seeds | 40% |
+| Chest | Flax String | Flax | Flax Seeds |
+| :--- | :--- | :--- | :--- |
+| Fletcher | 60% | 45% | — |
+| Shepherd | 40% | 50% | — |
+| Plains / Savanna / Taiga house | — | 35% | 40% |
+
+### 🏕️ Structures
+The **Fletcher's Camp** chest also stocks **Flax** and **Flax String** — see [[Structures]].
 
 ## 🚜 Cultivation
 1. **Planting:** Right-click **Flax Seeds** on tilled Farmland.
