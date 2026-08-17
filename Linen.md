@@ -53,5 +53,6 @@ Linen lives in its own **Fletcher's Trestle: Decorations** creative tab, so the 
 
 ## See also
 * [[The Weapon Rack]]: hang your bow on a linen wall
+* [[Nails & Garlands]]: bunting to string across it
 * [[Flax Farming]]: growing and finding flax
 * [[Villager Trades]]

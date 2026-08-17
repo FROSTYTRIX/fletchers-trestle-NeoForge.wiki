@@ -122,4 +122,4 @@ Fletchings control the arrow's "Drag" (how fast it slows down in the air) and it
 **Homing**: Will (partially) home toward the aimed entity.
 **Recovery**: When the arrow hits an entity, it has a 25% chance of dropping instead of disappearing.
 **Ghostly**: Passes through the first block it's supposed to hit
-**Coloured Feathers**: Cosmetic variants of the plain feather with identical accuracy; they just tint the fletching on the finished arrow. The five bright colours drop from the matching **parrot** variants (red, blue, green, cyan, light gray); **brown** drops from **eagles**.
+**Coloured Feathers**: Cosmetic variants of the plain feather with identical accuracy; they just tint the fletching on the finished arrow. The five bright colours drop from the matching **parrot** variants (red, blue, green, cyan, light gray); **brown** drops from **eagles**. They also weave into [[Nails & Garlands|garlands]].
