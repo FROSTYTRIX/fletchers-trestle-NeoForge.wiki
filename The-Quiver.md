@@ -26,4 +26,7 @@ While holding a bow or crossbow, the Quiver allows you to cycle through your ava
 A dedicated overlay appears on your screen to show which arrow is currently selected. The position of this HUD can be adjusted in the mod's configuration file.
 
 ## Mechanics
-When you fire a bow, the mod will automatically pull the selected arrow from the Quiver. If the selected slot is empty, it will default to the next available projectile.
+When you fire a bow, the mod automatically pulls the selected arrow from the Quiver. If the selected slot runs out, the selection moves on to the next slot that still holds arrows, so the Quiver keeps feeding your bow until it is genuinely empty.
+
+### Quick Nock
+The **[[Quick Nock|Enchantments]]** enchantment advances the selection after *every* shot, so you cycle through your loaded arrow types as you fire instead of committing to one.

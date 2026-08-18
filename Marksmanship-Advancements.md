@@ -19,5 +19,23 @@ Open the **Marksmanship** tab in the vanilla Advancements screen (`L`) to see yo
 | **Sharpshooter (20)** | Reach archery level **20**. |
 | **Master Archer (30)** | Reach archery level **30**. |
 | **Tame an Eagle** | Tame an [[Eagles|Eagle]]. |
+| **Everything on Tap** | Get a [[Quiver|The Quiver]]. |
+
+## 🪵 The workshop
+
+| Advancement | How to earn it |
+|-------------|----------------|
+| **Sit and Shave** | Craft a [[Shaving Horse|The Shaving Horse]]. |
+| **Bending the Rules** | Craft a [[Steam Box|The Steam Box]]. |
+| **Tipping Point** | Craft a [[Dipping Vat|Glass Vial Potion Arrows]]. |
+| **Sowing the Line** | Get your hands on [[flax|Flax Farming]]. |
+| **Spun by Hand** | Spin flax into Flax String. |
+| **Woven** | Weave your first [[Linen]]. |
+| **Full Spectrum** 🏅 | Dye linen into **all sixteen** colours. |
+| **Somewhere to Hang It** | Craft a [[Weapon Rack|The Weapon Rack]]. |
+| **Trophy Wall** 🏅 | Actually hang a bow or crossbow on one. |
+| **Party Trick** | Weave a [[Garland|Nails & Garlands]]. |
+
+🏅 marks a goal-frame advancement.
 
 See [[Archery Skills]] for how levels and XP work.

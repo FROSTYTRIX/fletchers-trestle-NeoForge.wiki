@@ -1,6 +1,6 @@
 # Enchantments
 
-> Fletcher's Trestle introduces unique enchantments.
+> Fletcher's Trestle introduces six unique archery enchantments, all obtainable from the enchanting table.
 
 ### 🌬️ Gale Force
 * **Max Level:** 3
@@ -13,6 +13,18 @@
 ### 🌿 Photosynthesis
 * **Max Level:** 3
 * **Effect:** Slowly repairs the weapon's durability when the player is standing in direct sunlight. Higher levels increase the repair speed. Bows with non-wood riser and/or Nether stem limbs are not compatible.
+
+### 🎯 Tinker's Mark
+* **Max Level:** 5
+* **Effect:** Adds **2% tuning per level**, up to 10% at level five, never exceeding 100%. The bonus is written into the bow itself, so it shows on the tooltip and genuinely speeds up the draw. Removing the enchantment at a grindstone restores the tuning you originally earned at the [[Fletching Table|The Fletching Table]], so nothing is lost or double-counted.
+
+### 🏹 Quick Nock
+* **Max Level:** 1
+* **Effect:** The [[Quiver|The Quiver]] advances to the next loaded arrow type after **every shot**, cycling through your arrow types as you fire rather than staying on one.
+
+### 💥 Follow Through
+* **Max Level:** 3
+* **Effect:** Consecutive hits build damage: **2% per hit per level**, capped at five hits, so a full run at level 3 lands roughly 30% harder. Any arrow that hits something other than a target resets the streak. The streak is tracked on the archer, so it rewards not missing rather than focusing a single enemy.
 
 ### 🧪 Compatibility
 Most standard vanilla enchantments (Power, Punch, Flame) remain compatible with Modular Bows, though their effectiveness may scale differently based on the weapon's base stats.
