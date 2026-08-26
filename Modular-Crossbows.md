@@ -21,6 +21,11 @@ The Crossbow Bench has a dedicated attachment slot. Fitted attachments change ho
 * **Scope** (Spyglass): an *optic* that lets you zoom/aim down sights. Toggle the scope in-game with `V` (default).
 * **Magazine**: a *mechanism* that loads multiple bolts and fires them one per click, at the cost of a longer reload.
 
+## Tuning and woods
+A crossbow keeps the **Tuning %** of the bow it was made from, and here it buys a **faster reload** rather than a faster draw. Build the bow well and the crossbow inherits it.
+
+It keeps the bow's woods too, so a [[Composite Bows|composite bow]] becomes a composite crossbow, with both woods' traits and both limbs visible on the item.
+
 ## Mechanics
 * **Ammunition:** Compatible with standard arrows, fireworks, and **Modular Arrows**.
 * **Hold the shot:** Like a vanilla crossbow, a loaded modular crossbow holds its charge until you fire.

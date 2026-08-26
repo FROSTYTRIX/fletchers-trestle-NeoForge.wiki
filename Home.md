@@ -19,12 +19,13 @@ Master the art of fletching using custom workstations:
 #### 🏹 [Modular Weaponry](Weapon-Assembly)
 Mix and match **Risers**, **Limbs**, and **Strings** to create a weapon tailored to your playstyle. 
 * [Modular Bows](Modular-Bows)
+* [Composite Bows](Composite-Bows): *new in 2.6.0*
 * [Modular Crossbows](Modular-Crossbows)
 * [Modular Arrows](Modular-Arrows)
 * [Glass-Vial Potion Arrows](Glass-Vial-Potion-Arrows): *new in 2.0.0*
 
-#### 🪶 [Eagles](Eagles): *new in 2.0.0, WIP*
-A new feathered companion that fetches your shot arrows and hunts at your command. Natural spawning disabled by default this release while the model is being finalised: the spawn egg and all gameplay still work.
+#### 🪶 [Eagles](Eagles): *new in 2.0.0*
+A feathered companion that fetches your shot arrows and hunts at your command. Eagles spawn naturally in mountain biomes as of 2.3.0, and the toggle for that is in [Configuration](Configuration).
 
 #### 🎯 [The Marksmanship Update](Archery-Skills): *new in 2.1.0*
 A whole progression layer for archers:

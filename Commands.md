@@ -8,11 +8,16 @@ All commands live under `/fletcherstrestle` with the short alias **`/ft`**. They
 Build modular gear straight from the registries:
 
 ```
-/ft give bow <limb> <riser> <string>
-/ft give arrow <head> <shaft> <fletching>
-/ft give crossbow <limb> <riser> <string> [attachment]
+/ft give bow <limb> <riser> <string> [tuning] [lower_limb]
+/ft give arrow <head> <shaft> <fletching> [count]
+/ft give crossbow <limb> <riser> <string> [attachment] [tuning] [lower_limb]
 ```
 
+* `tuning` is `0.0` to `1.0`, and defaults to a perfect `1.0`.
+* `lower_limb` builds a [[Composite Bows|composite]] from two woods. It ignores the
+  `composite_bows` config, and tells you when the result could not be crafted.
+* Pass `none` as the crossbow's `attachment` to fit nothing and still reach the
+  arguments behind it.
 * Material arguments **suggest** valid ids as you type.
 * For your own (`fletcherstrestle`) materials, type the **bare path** (e.g. `oak`, `bodkin_point`).
 * For materials from another datapack namespace, use the full `namespace:path` form.

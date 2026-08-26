@@ -23,12 +23,26 @@
 * `minimum_score` (default `0.2`): minimum quality score on a total
   miss.
 
+#### Crafting
+
+* `composite_bows` (default `false`): allows a bow to be built from
+  **two different woods**. A composite averages the pair's draw time
+  and damage but keeps every trait either wood has, which is strong
+  enough that a server should opt in deliberately. While it is off,
+  mismatched limbs will not assemble.
+
+```toml
+[crafting]
+  composite_bows = true
+```
+
+See [[Composite Bows]] for what the toggle unlocks.
+
 #### Eagles
 
-* `natural_spawning` (default `false` in 2.0.0): master toggle for
+* `natural_spawning` (default `true` since 2.3.0): master toggle for
   natural eagle spawning (mountain-biome spawn pool + nest worldgen
-  feature). Disabled by default while the eagle model is WIP.
-  The spawn-egg item works regardless.
+  feature). The spawn-egg item works regardless.
 
 ```toml
 [eagles]

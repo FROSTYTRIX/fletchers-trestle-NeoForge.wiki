@@ -12,6 +12,7 @@
 
 ### 🏹 Modular Equipment
 * [[Modular Bows]]
+* [[Composite Bows]] *(2.6.0)*
 * [[Modular Arrows]]
 * [[Glass Vial Potion Arrows]]
 * [[The Quiver]]
@@ -33,7 +34,7 @@
 * [[Villager Trades]]
 
 ### 🪶 Companions
-* [[Eagles]] *(WIP)*
+* [[Eagles]]
 
 ### 📜 Reference
 * [[Materials & Stats]]
