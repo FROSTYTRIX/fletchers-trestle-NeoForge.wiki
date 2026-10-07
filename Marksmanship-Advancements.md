@@ -10,6 +10,7 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 |-------------|----------------|
 | **Fletcher's Trestle *(root)*** | Craft a Drawknife and begin your bowyer's journey. |
 | **Pull Up a Trestle** | Assemble your first Modular Bow. |
+| **Good as New** | Restring a bow or crossbow at the Fletching Table. |
 | **Quiver Starter** | Fletch a Modular Arrow. |
 | **Everything on Tap** | Get a Quiver and carry more than one kind of arrow. |
 | **The Gunsmith** | Build a Crossbow Bench. |
@@ -21,6 +22,10 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 | **Marksman** | Reach archery level 10. |
 | **Sharpshooter** | Reach archery level 20. |
 | **Master Marksman** | Reach archery level 30. |
+| **Legendary Bowman** | Reach archery level 40. |
+| **One with the Bow** | Reach archery level 50. |
+| **A Master's Touch 🏅** | Unlock a capstone at the tip of a maxed skill branch. |
+| **Two of Three** | Own two capstones. |
 | **Falconry** | Tame an eagle. |
 
 ## 🪵 The workshop

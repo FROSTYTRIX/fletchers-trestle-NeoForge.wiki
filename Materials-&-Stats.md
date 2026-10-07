@@ -19,7 +19,7 @@ The Riser is the core of your weapon. Metal risers are heavier but significantly
 ### 🪵 Limb Materials (Wood Types)
 The wood type of your **Pliable Limbs** determines the primary firing characteristics.
 
-| Wood Type | Draw speed (ticks:second) | Danage Mult | Modifiers |
+| Wood Type | Draw speed (ticks:second) | Damage Mult | Modifiers |
 | :--- | :--- | :--- | :--- |
 | **Oak** | 20:1| 1x | None |
 | **Birch** | 10:0.5 | 0.7x | None |
@@ -40,6 +40,10 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 **Slow Fall**: While the player draws/aims mid-air, he is given the slow-falling effect.
 **Ignited**: Bow has Flame enchant by default
 **Warped**: Arrows shot from this bow will fly straight. They are not affected by gravity.
+
+These traits travel with **any** arrow the bow fires, vanilla arrows included, and with the arrows of mobs carrying modular bows.
+
+> **Pale oak** doesn't grow in this version of the game, so its limbs are only found, in Trial Chamber vaults and supply chests. See [[Out in the World]].
 
 ### 🧵 String Types
 | String | Velocity Mult | Durability Cost | Modifiers |

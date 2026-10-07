@@ -1,6 +1,6 @@
 # Enchantments
 
-> Fletcher's Trestle introduces six unique archery enchantments, all obtainable from the enchanting table.
+> Fletcher's Trestle introduces six unique archery enchantments. Find them at the **enchanting table**, as books from **Librarians**, on the Fletcher's **enchanted modular weapons**, and in **Trial Chamber** vaults (see [[Out in the World]]).
 
 ### 🌬️ Gale Force
 * **Max Level:** 3
@@ -12,7 +12,7 @@
 
 ### 🌿 Photosynthesis
 * **Max Level:** 3
-* **Effect:** Slowly repairs the weapon's durability when the player is standing in direct sunlight. Higher levels increase the repair speed. Bows with non-wood riser and/or Nether stem limbs are not compatible.
+* **Effect:** Slowly repairs the weapon's durability when the player is standing in direct sunlight. Higher levels increase the repair speed. Bows with a metal riser or Nether stem limbs are not compatible; for a [[composite|Composite Bows]], **both** woods must be from the Overworld. Bows that can't photosynthesise can be restrung instead, see [[The Fletching Table]].
 
 ### 🎯 Tinker's Mark
 * **Max Level:** 5

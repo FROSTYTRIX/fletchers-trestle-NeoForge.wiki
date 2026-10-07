@@ -10,6 +10,8 @@
 
 ### Client (local UI only)
 
+* `quiver_on_back` (default `true`, under `[rendering]`): show quivers on
+  players' backs.
 * **Quiver HUD Position** (`quiver_hud_x`, `quiver_hud_y`): adjust
   the X and Y coordinates of the Quiver ammo overlay on your screen.
 
@@ -37,6 +39,28 @@
 ```
 
 See [[Composite Bows]] for what the toggle unlocks.
+
+* `restring_repair` (default `0.5`): share of a weapon's durability one
+  restring at the Fletching Table gives back.
+* `retune_cost` (default `0.1`): share of durability a retune costs when
+  you don't restring at the same time. A retune that would break the
+  weapon is refused.
+
+#### Marksmanship
+
+* `capstone_cost` (default `10`): skill points a capstone costs.
+* `max_capstones` (default `2`): how many of the three capstones one
+  archer may own. With the default `max_level` of 50, three maxed
+  branches plus two capstones spend every point.
+
+See [[Archery Skills]] for the capstones themselves.
+
+#### World
+
+* `armed_mobs` (default `true`): whether skeletons, strays, bogged and
+  pillagers can spawn with modular bows and crossbows. Which mobs, how
+  often and which woods live in the `mob_armory` data map, see
+  [[Modpack Integration]].
 
 #### Eagles
 

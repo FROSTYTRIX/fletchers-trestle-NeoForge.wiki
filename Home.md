@@ -35,6 +35,9 @@ A whole progression layer for archers:
 * [The Fletcher's Guide](The-Fletcher's-Guide): an in-game guidebook (craft a Book + Feather).
 * [Commands](Commands): `/ft` give helpers, registry inspection, and archery tools.
 
+#### 💀 [Out in the World](Out-in-the-World)
+Armed skeletons and pillagers carrying modular weapons, Trial Chamber loot, and where to find pale oak.
+
 #### 🏕️ [Structures](Structures)
 Stumble across a **Fletcher's Camp** in forests, taigas, plains, and meadows: an abandoned woodworking camp with the workstations and a supply chest.
 

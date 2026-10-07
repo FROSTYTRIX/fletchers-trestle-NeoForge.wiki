@@ -25,4 +25,12 @@ To learn the modifiers and different values, check the [[Materials & Stats]] pag
 *New in 2.6.0.* If the server enables it, the two limbs can be **different woods**. The bow then averages their draw time and damage but keeps **every trait either wood has**, and shows both woods on the item. See [[Composite Bows]].
 
 ## Tuning
-Once components are placed, you must complete the **Tuning Minigame** to finalize the weapon. The better the tune grants, the faster the draw.
+Once components are placed, you must complete the **Tuning Minigame** to finalize the weapon. The better the tune, the faster the draw. A soft click tells you the moment you reach full draw, since draw time varies so much between woods.
+
+## Upkeep
+A bow's durability comes from its riser. Two ways to keep it going:
+* **Photosynthesis** (enchantment): a wooden bow with Overworld limbs mends itself in daylight.
+* **Restringing** at the [[Fletching Table|The Fletching Table]]: works on any bow, metal risers included, and can swap the string type while you're at it.
+
+## Sounds
+Bows creak as you draw (deeper for heavier limbs) and the release depends on the string: flax thrums, spider string twangs, high tension cracks. Pack authors can give their own strings a `release_sound`, see [[Modpack Integration]].

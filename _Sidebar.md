@@ -30,6 +30,7 @@
 * [[Nails & Garlands]]
 
 ### 🏕️ World
+* [[Out in the World]]
 * [[Structures]]
 * [[Villager Trades]]
 

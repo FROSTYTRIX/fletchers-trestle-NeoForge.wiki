@@ -25,7 +25,12 @@ The fletcher no longer sells vanilla bows and crossbows. Every weapon it sells i
 ### About the randomised weapons
 * **Parts are drawn from the material registries**, so any limbs, risers, or strings added by a modpack can show up in trades automatically.
 * **Tuning is randomised between 55% and 90%.** A village-made weapon is respectable, but a good run at the [[Fletching Table|The Fletching Table]] still beats it: buying is convenience, not the best gear.
-* **Enchanted weapons** use the same enchantment roll and price scaling as vanilla's enchanted-gear trades.
+* **Enchanted weapons** use the same enchantment roll and price scaling as vanilla's enchanted-gear trades, and can roll this mod's own enchantments.
+* **Every weapon is a buildable one**: a high-tension string always comes on a metal riser.
+* Bought weapons carry a maker's stamp: *Made by a village fletcher*.
+
+## 📚 Librarian
+The Librarian sells this mod's six enchantments as books, like any vanilla enchantment.
 
 ## 🐑 Shepherd
 

@@ -16,6 +16,8 @@ Right-click while holding the Quiver to open its internal inventory. You can als
 ### Equipping
 The Quiver is designed to be kept in your inventory. (Curios/Bobbles compatibility WIP)
 
+The **selected arrow sticks out of the quiver**, fletching up, in your inventory and where it **hangs on your back**, so other players can see your coloured feathers. Hidden under an elytra; turn it off with `quiver_on_back` in the client config.
+
 ## Controls & HUD
 While holding a bow or crossbow, the Quiver allows you to cycle through your available ammunition without opening your inventory.
 

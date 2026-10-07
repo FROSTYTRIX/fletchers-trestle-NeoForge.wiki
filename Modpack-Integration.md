@@ -46,6 +46,51 @@ Each JSON has the same shape:
 - **`texture`**: optional override; falls back to a conventional path
   in the material's own namespace.
 - **`effects`**: optional list of declarative behaviors.
+- **`release_sound`** *(strings only)*: the sound id the bow plays when this string looses an arrow. A plain id, so it can name a sound defined only in your resource pack's `sounds.json`; no registration needed.
+
+### Mobs with modular weapons
+The data map `data/<pack>/data_maps/entity_type/mob_armory.json` lists the mobs that carry modular weapons. Every listed mob that spawns holding a vanilla bow or crossbow gets the modular one: both limbs from the first `common` wood, with `riser` and `string`. Some are then **modified** so at least one limb is a *signature* wood:
+
+```json
+{ "values": {
+    "minecraft:skeleton": { "common": ["oak"], "native_woods": true,
+                            "fallback": ["spruce", "birch", "jungle", "acacia", "dark_oak", "cherry"],
+                            "composite_chance": 0.25 },
+    "minecraft:bogged":   { "common": ["oak"], "woods": ["mangrove"], "composite_chance": 0.5 }
+} }
+```
+
+* `min_chance` / `max_chance` (defaults 0.33 / 0.66): chance the weapon is modified, sliding with local difficulty.
+* `common` (default `["oak"]`): the base wood. In a modified weapon, common woods only ever pair with a signature wood in a composite.
+* `woods`: signature woods the mob always has.
+* `native_woods`: also count the spawn biome's woods as signature, from the second data map below.
+* `fallback`: signature woods for when the above give none (oak-only or treeless biomes).
+* `composite_chance`: chance a modified weapon laminates two woods. Ignored while the server's `composite_bows` is off.
+* `risers` / `strings`: weighted tables, e.g. `{ "wood": 4, "copper": 1, "iron": 1 }` (the defaults) and `{ "spider": 3, "flax": 2, "high_tension": 1 }`. The riser rolls first; a string that needs a metal riser is only rolled on one.
+* `min_tuning` / `max_tuning` (defaults 0.4 / 0.8).
+
+The mob's enchantments carry over. Avoid gravity-free limbs for mobs: their aim leads for gravity. Brain-driven mobs (piglins) can't use modular crossbows.
+
+The biome side lives in `data/<pack>/data_maps/worldgen/biome/native_woods.json`. Keys are biome ids or `#tags`; match each biome once:
+
+```json
+{ "values": {
+    "#minecraft:is_taiga": { "woods": ["spruce"] },
+    "mypack:redwood_grove": { "woods": ["mypack:redwood"] }
+} }
+```
+
+Oak isn't listed per biome since it grows nearly everywhere; mobs that want it name it in their own `limbs`. The mob must spawn holding a vanilla bow or crossbow; its enchantments carry over. Avoid gravity-free limbs for mobs: their aim leads for gravity. Brain-driven mobs (piglins) can't use modular crossbows.
+
+### Loot function: `fletcherstrestle:random_assembly`
+Turns a bare `fletcherstrestle:modular_bow` or `modular_crossbow` in any loot table into a finished weapon with random parts (metal-riser rule respected):
+
+```json
+{ "function": "fletcherstrestle:random_assembly", "min_tuning": 0.6, "max_tuning": 0.95, "limbs": ["pale_oak"] }
+```
+
+### Effect descriptions (Java)
+`MaterialEffect` has an optional `describe()` returning a short trait name. The guidebook's material tables are generated from the registries and list whatever traits your effects describe; effects that return nothing simply don't appear.
 
 ---
 
