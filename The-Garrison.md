@@ -2,7 +2,7 @@
 
 > A crossbow **Emplacement** and the **Bolt Warden**, a clockwork golem that crews it. The post is inert on its own and the warden has no weapon of its own: together they defend your base along the sightlines you choose.
 
-*The models and textures are placeholders for now.*
+> 🚧 **Work in progress.** A first playable version: the models and textures are placeholders, and the numbers and behaviour may still change.
 
 ## 🔩 Building a Bolt Warden
 
