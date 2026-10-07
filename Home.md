@@ -27,6 +27,9 @@ Mix and match **Risers**, **Limbs**, and **Strings** to create a weapon tailored
 #### 🪶 [Eagles](Eagles): *new in 2.0.0*
 A feathered companion that fetches your shot arrows and hunts at your command. Eagles spawn naturally in mountain biomes as of 2.3.0, and the toggle for that is in [Configuration](Configuration).
 
+#### 🏰 [The Garrison](The-Garrison): *new in 2.7.0*
+A crossbow Emplacement and the Bolt Warden, a clockwork golem that crews it against hostile mobs.
+
 #### 🎯 [The Marksmanship Update](Archery-Skills): *new in 2.1.0*
 A whole progression layer for archers:
 * [Archery Skills](Archery-Skills): earn XP from your shots and spend points on **Draw**, **Crit**, and **Aim** (press `K`).

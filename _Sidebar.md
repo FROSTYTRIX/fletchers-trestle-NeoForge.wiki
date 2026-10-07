@@ -36,6 +36,7 @@
 
 ### 🪶 Companions
 * [[Eagles]]
+* [[The Garrison]] *(2.7.0)*
 
 ### 📜 Reference
 * [[Materials & Stats]]

@@ -11,6 +11,7 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 | **Fletcher's Trestle *(root)*** | Craft a Drawknife and begin your bowyer's journey. |
 | **Pull Up a Trestle** | Assemble your first Modular Bow. |
 | **Good as New** | Restring a bow or crossbow at the Fletching Table. |
+| **Wind It Up** | Build a Bolt Warden from a T of stripped logs and a Mechanical Trigger ([The Garrison](The-Garrison)). |
 | **Quiver Starter** | Fletch a Modular Arrow. |
 | **Everything on Tap** | Get a Quiver and carry more than one kind of arrow. |
 | **The Gunsmith** | Build a Crossbow Bench. |
