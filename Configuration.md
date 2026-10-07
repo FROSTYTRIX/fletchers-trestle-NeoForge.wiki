@@ -62,6 +62,15 @@ See [[Archery Skills]] for the capstones themselves.
   often and which woods live in the `mob_armory` data map, see
   [[Modpack Integration]].
 
+#### Garrison
+
+Under `[garrison]`:
+
+* `range` (default `16`): how far an emplacement shoots, in blocks.
+* `scoped_range` (default `32`): its range with a scope fitted.
+* `half_cone` (default `45`): degrees either side of its facing.
+* `home_radius` (default `16`): how far a Bolt Warden strays from where it was built, and how far from there it looks for emplacements.
+
 #### Eagles
 
 * `natural_spawning` (default `true` since 2.3.0): master toggle for

@@ -46,6 +46,9 @@ Each JSON has the same shape:
 - **`texture`**: optional override; falls back to a conventional path
   in the material's own namespace.
 - **`effects`**: optional list of declarative behaviors.
+- **Stat flags worth knowing**: limbs take `agility` and `photosynthetic`
+  (default true; false for Nether woods), risers take `metal`, strings take
+  `requires_metal_riser` and `overdraw_shake` (the flax wobble).
 - **`release_sound`** *(strings only)*: the sound id the bow plays when this string looses an arrow. A plain id, so it can name a sound defined only in your resource pack's `sounds.json`; no registration needed.
 
 ### Mobs with modular weapons
@@ -96,7 +99,7 @@ Turns a bare `fletcherstrestle:modular_bow` or `modular_crossbow` in any loot ta
 
 ## The effect vocabulary
 
-19 built-in effect types cover everything the vanilla materials do:
+25 built-in effect types cover everything the built-in materials do:
 
 **On-hit damage modifiers** (run BEFORE damage applies, on
 head/shaft/fletching defs):
@@ -131,6 +134,15 @@ head/shaft/fletching defs):
 - `set_arrow_no_gravity`: warped limb
 - `set_arrow_flag`: spruce punch, copper conductive
 - `apply_effect_to_shooter`: acacia limb speed buff
+
+**Arrow specials** (the arrow carries them out; on head/shaft/fletching):
+
+- `black_hole`: collapses into a black hole on impact
+- `splash_potion` (`radius`): can be dipped; splashes its potion on impact
+- `resonance` (`delay`, `damage_factor`): delayed follow-up hit
+- `phase_through_blocks` (`blocks`): slips through cover (vex fletching)
+- `grapple` (`pull`, `max_ticks`, `max_distance`): reels the shooter in
+- `deploy_rope` (`max_length`): lets a rope down from a ceiling
 
 **Scripted escape hatch** (any def):
 
@@ -215,22 +227,31 @@ Your custom effect class implements `MaterialEffect`, overrides
 whichever lifecycle hooks it needs, and exposes a `MapCodec` for JSON
 parsing. Pack JSONs then reference `"type": "mypack:my_effect"`.
 
+`replacesArrowHit` and `replacesArrowHitBlock` let an effect take an
+impact over entirely: return `true` and the arrow skips everything else
+for that hit, so finish the arrow off yourself.
+
 ---
 
 ## What's still hardcoded
 
-Five head behaviors retain their Java-side logic because they need
-stateful coordination with the arrow's tick loop that the simple
-effect hooks can't express cleanly. They're still reachable: a
-modpack can add new materials with the same id and the behavior
-will fire, but the *id strings* below are reserved keywords:
+No material id is special-cased any more. Left in code: the crossbow
+stock texture (`item/mechanical_trigger`), the villager trade tiers and
+prices, and the rope block that `deploy_rope` uses.
 
-- `glass_vial`: potion splash on impact
-- `resonance_tip`: delayed echo damage
-- `weighted_hook`: hook + pull-the-shooter grapple
-- `trailing_rope`: drops a block chain downward from impact
-- `vex` (fletching): phases through one block of cover
-- `flax` (string): aim jitter on overdraw
+---
+
+## Beyond materials
+
+| What | Where |
+|------|-------|
+| Garland feathers and their colours | item data map `data/<ns>/data_maps/item/garland_feather.json`, e.g. `{"values": {"mypack:peacock_feather": {"colour": "#1F7A8C"}}}` |
+| Garland strings | item tag `fletcherstrestle:garland_strings` |
+| Bolt Warden body blocks | block tag `fletcherstrestle:garrison_golem_body` |
+| What winds a warden up | item tag `fletcherstrestle:mechanisms` |
+| Warden drops | loot table `fletcherstrestle:entities/garrison_golem` |
+| Emplacement targets | entity type tags `fletcherstrestle:garrison_targets` / `garrison_ignores` |
+| Emplacement range and cone, warden radius | server config `[garrison]` |
 
 ---
 
@@ -242,8 +263,8 @@ Adding a material to your pack:
 2. Texture at `assets/<pack>/textures/entity/projectiles/<part>/<id>.png` ✓
 3. Translation key `material.<pack>.<id>` in your lang file ✓
 4. Ingredient (single item / item list / tag) ✓
-5. Tag entry in the matching `fletcherstrestle:<slot>` tag so the
-   fletching menu accepts the input ✓
+5. Nothing else: the Fletching Table accepts any item your `ingredient`
+   matches ✓
 
 Full reference in
 [MODPACK_INTEGRATION.md](https://github.com/FROSTYTRIX/fletchers-trestle-NeoForge/blob/main/MODPACK_INTEGRATION.md).

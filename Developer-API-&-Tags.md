@@ -13,9 +13,10 @@ in the source) for the full reference.
 
 ## 🏷️ Item Tags
 
-Use these tags to mark items as valid inputs for the fletching menu.
-A modpack adding a new material should extend the matching tag *and*
-ship a material def JSON (see [[Modpack Integration]]).
+A Fletching Table slot accepts any item a material def's `ingredient`
+matches, so a new material needs **only** its def JSON (see
+[[Modpack Integration]]). These tags are a second way in, for items you
+want a slot to take without a def of their own.
 
 | Tag | Slot it gates |
 |-----|---------------|
@@ -26,9 +27,15 @@ ship a material def JSON (see [[Modpack Integration]]).
 | `fletcherstrestle:arrow_heads` | Arrow head slot |
 | `fletcherstrestle:arrow_fletching` | Arrow fletching slot |
 
-The tag controls **whether the slot accepts the item at all**. The
-material def's `ingredient` field controls **which material id results**
-from that input.
+Other tags:
+
+| Tag | Use |
+|-----|-----|
+| `fletcherstrestle:garland_strings` (item) | Strings a garland can be woven on |
+| `fletcherstrestle:mechanisms` (item) | Fits the Crossbow Bench's trigger slot and winds up a Bolt Warden |
+| `fletcherstrestle:garrison_golem_body` (block) | Blocks a Bolt Warden is built from (stripped logs and woods) |
+| `fletcherstrestle:garrison_targets` (entity type) | Shot by emplacements even though they aren't hostile |
+| `fletcherstrestle:garrison_ignores` (entity type) | Never shot by emplacements |
 
 ---
 
@@ -119,20 +126,12 @@ Material JSON references it as
 
 ---
 
-## ⚠️ Reserved id keywords
+## ✅ No reserved ids
 
-A handful of head behaviors are still Java-side (they need stateful
-coordination with the arrow's tick loop that the effect hooks can't
-express cleanly yet). The id strings below are reserved: a modpack
-can add a material with these ids, but the specific behavior will
-*only* fire if the stored id matches the built-in:
-
-- `glass_vial` (head): potion splash
-- `resonance_tip` (head): delayed echo damage
-- `weighted_hook` (head): block-stick + shooter pull
-- `trailing_rope` (head): drops block chain downward
-- `vex` (fletching): phases through one block of cover
-- `flax` (string): aim jitter on overdraw
-
-Future API extensions may lift these into the effect system too.
-Until then, treat them as reserved.
+Every special behavior is an effect or a stat now, so no material id is
+special-cased in code. The splash potion, resonance, grapple, rope,
+phasing and black hole behaviors are the effects `splash_potion`,
+`resonance`, `grapple`, `deploy_rope`, `phase_through_blocks` and
+`black_hole`; the flax shake is the string stat `overdraw_shake`; and
+Photosynthesis reads the limb stat `photosynthetic`. See
+[[Modpack Integration]].
