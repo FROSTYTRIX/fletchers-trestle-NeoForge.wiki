@@ -20,6 +20,15 @@ All three "what am I looking at" tooltip mods are supported. Pointing at a **Ste
 
 These integrations are soft dependencies: install whichever you prefer (or none) and everything else works the same.
 
+## 🧪 Potion Blender and other potion mods
+The **Dipping Vat** stores the whole potion it's given, not just its name, so
+potions made of custom effects work like any other:
+
+* **Potion Blender**: pour a combined potion into the vat and every effect
+  goes onto your glass-vial arrows and vanilla tipped arrows. Bottles filled
+  back out of the vat are still Combined Potions.
+* Any mod that adds potions through the vanilla system works the same way.
+
 ## 🔧 Tech & automation mods
 Because the **Steam Box** and **Dipping Vat** expose standard NeoForge capabilities, fluid pipes/pumps and item conduits from tech mods can interact with them directly:
 

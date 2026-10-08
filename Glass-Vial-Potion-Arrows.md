@@ -7,7 +7,11 @@
 1. **Craft an empty Glass-Vial arrow** at the Fletching Table by
    using a `Glass Bottle` in the head slot, any shaft, any fletching.
 2. **Fill the Dipping Vat** with any potion (right-click the vat with
-   a potion bottle). The vat accepts any vanilla or modded potion.
+   a potion bottle). The vat accepts any vanilla or modded potion,
+   including mixed potions with several effects (from **Potion Blender**,
+   for example): every effect is kept, on the arrow and in any bottle you
+   fill back out of the vat. Only the same potion tops up a vat that
+   already holds one.
 3. **Dip the Glass-Vial arrow** in the filled vat: sneak-right-click
    the vat while holding the arrow. The arrow comes out tipped with
    that potion.
