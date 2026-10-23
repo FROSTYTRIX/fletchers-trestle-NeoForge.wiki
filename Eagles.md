@@ -1,40 +1,38 @@
 # Eagles
 
-> A new feathered companion in 2.0.0. Eagles can fetch your shot arrows,
-> hunt at your command, and roost in nests. They roam mountain biomes
-> in the wild and can be tamed.
-
-> ⚠️ **2.0.0 ships with eagle natural spawning DISABLED by default**
-> while the eagle model is still being finalised. The spawn egg works,
-> the tame/fetch/hunt/whistle/perch/nest systems are all live,
-> only the worldgen path is gated. See [Enabling wild
-> spawning](#enabling-wild-spawning) at the bottom of this page.
+> A feathered companion. Eagles fetch your shot arrows, dive on what you
+> mark, roost on perches and in nests, and ride thermals over the
+> mountains they live in. Wild ones can be tamed.
 
 ---
 
 ## Acquiring an eagle
 
-### Spawn Egg (creative / pre-release)
+### Spawn Egg
 
-`[WIP] Eagle Spawn Egg` is available in the creative tab. The `[WIP]`
-prefix flags that the model is still placeholder: gameplay works,
-visuals are pending.
+The **Eagle Spawn Egg** is in the creative tab.
 
-### Wild eagles (disabled by default in 2.0.0)
+### Wild eagles
 
-When enabled via config, wild eagles patrol exposed ridges in
-mountain-tagged biomes. They live around naturally-generated **Eagle
-Nests** and are not hostile to players.
+Wild eagles live on exposed, sunlit ridges in mountain biomes, around
+naturally generated **Eagle Nests**. They aren't hostile to players.
 
 ---
 
 ## Taming
 
-Feed a wild eagle **raw meat** until it bonds. A tamed eagle will:
+Feed a wild eagle **raw rabbit, cod or salmon** until it bonds (each
+feeding has a 30% chance). A tamed eagle:
 
-- Follow its owner.
-- Sit / stand on command (right-click empty hand).
-- Be addressable by an [Eagle Whistle](#eagle-whistle).
+- **Keeps you company, falconry style.** While you're on the move it
+  circles overhead, a little ahead of where you're heading. Stand still
+  for a few seconds and it comes down to a lookout nearby, a post, a
+  branch or the top of a wall, and waits there until you set off again.
+  Under a roof or underground it stays close and lands sooner.
+- Catches up by teleporting if it's left more than 48 blocks behind.
+- Sits / stands on command (right-click with an empty hand). Told to sit
+  in mid-air, it glides down first.
+- Can be addressed by an [Eagle Whistle](#eagle-whistle).
 
 ---
 
@@ -54,15 +52,42 @@ returns them to your inventory.
 
 ## Hunting
 
-With a tamed eagle nearby:
+With a tamed eagle nearby, **aim through a spyglass** at a mob for three
+seconds to mark it. The eagle **stoops** on it like a real raptor:
 
-- **Aim through a spyglass** at a hostile mob.
-- The eagle gains a hunt lock-on and **dives** at the target.
-- Useful for harassing mobs out of reach or distracting a target while
-  you reposition.
+1. It climbs high above the target, on the side it's coming from.
+2. It folds and **dives** at speed, leading a moving target.
+3. Each strike does its attack damage (3) and makes the target **glow**
+   for 3 seconds, so you can see it through the trees.
+4. It pulls up, circles, climbs, and goes again.
 
-The eagle disengages and returns when the target dies, escapes, or
-you stop aiming.
+The eagle softens and spots the target; the kill is yours. If the target
+is under cover there's no dive to be had, so it circles overhead marking
+it instead. Players and your own pets are only ever marked, never
+struck. It gives up after a minute, or once the target dies.
+
+### Wild hunting
+
+Wild eagles hunt for themselves every few minutes: a **rabbit** in the
+open, or a **fish** just under the surface, taken in a single stoop.
+
+---
+
+## In flight
+
+Eagles fly like birds rather than like a vanilla flying mob:
+
+- **Momentum and banking.** They keep their speed, turn in smooth banked
+  curves, dive much faster than they climb, and slow down as they arrive
+  instead of overshooting.
+- **They look ahead.** Hills, trees and walls are flown over or around
+  without stopping; the grid pathfinder is only used when the way is
+  genuinely closed in, and even then the route is flown as a curve.
+- **Thermals.** With nothing to do, an eagle circles wide and climbs over
+  its territory, glides off to the next thermal, and now and then comes
+  down to rest on its nest or a high lookout.
+- **Landings.** It comes in on a long glide and flares its wings to touch
+  down exactly, on a perch, a nest or a fence post.
 
 ---
 
@@ -75,16 +100,19 @@ A craftable utility item for remote control of your eagles.
 - **Open mode**: leave the whistle unbound. It addresses any tamed
   eagle of yours within range.
 
-Right-click in air to summon. Sneak-right-click on the ground to
-toggle fetch mode for the addressed eagle(s).
+Right-click in air to **recall**: the eagle drops what it's doing (a hunt,
+a perch, a fetch, though it still brings back any arrows it picked up)
+and comes straight in to land beside you. Sneak-right-click on the
+ground to toggle fetch mode for the addressed eagle(s).
 
 ---
 
 ## Eagle Perch (block)
 
-A craftable block. Tamed eagles will choose to rest on a nearby
-perch instead of standing on the ground, giving them a visible "home"
-in your base.
+A craftable block. Claim one for a tamed eagle, and whenever you're
+away (more than 32 blocks off, offline, or in another dimension) it
+glides home and lands on the crossbar to wait for you. Come back within
+12 blocks and it wakes up and rejoins you.
 
 ---
 
@@ -101,20 +129,15 @@ The nest is the eagle's nursery:
 
 ---
 
-## Enabling wild spawning
+## Turning wild spawning off
 
-Edit `config/fletcherstrestle-server.toml`:
+Wild eagles spawn by default. To turn them off, edit
+`config/fletcherstrestle-server.toml`:
 
 ```toml
 [eagles]
-  # Whether eagles spawn naturally in the world (mountain-biome spawn
-  # pool + nest worldgen feature).
-  # Disabled by default while the eagle model is WIP. The spawn-egg item
-  # still works regardless.
-  # Flip to true to re-enable everything; no other changes needed.
-  natural_spawning = true
+  natural_spawning = false
 ```
 
-Restart the world. Wild eagles will now spawn in mountain-tagged
-biomes and `EagleNestFeature` will generate nests during chunk
-decoration as designed.
+This stops both the spawn pool and nest generation; the spawn egg still
+works.
