@@ -30,6 +30,15 @@ feeding has a 30% chance). A tamed eagle:
   branch or the top of a wall, and waits there until you set off again.
   Under a roof or underground it stays close and lands sooner.
 - Catches up by teleporting if it's left more than 48 blocks behind.
+- **Flies as your wingman** when you take off on an elytra, matching your
+  speed off your right wingtip.
+- **Guards you** (on by default): when a mob hurts you, it stoops on the
+  attacker. Players and your own pets are never targeted. Turn it off with
+  the whistle's orders.
+- **Goes fishing** now and then when it's idle near water: it stoops to the
+  surface and brings you a fish from the vanilla fishing catch, the same way
+  it brings back arrows.
+- Calls out when it lands beside you.
 - Sits / stands on command (right-click with an empty hand). Told to sit
   in mid-air, it glides down first.
 - Can be addressed by an [Eagle Whistle](#eagle-whistle).
@@ -68,8 +77,18 @@ struck. It gives up after a minute, or once the target dies.
 
 ### Wild hunting
 
-Wild eagles hunt for themselves every few minutes: a **rabbit** in the
-open, or a **fish** just under the surface, taken in a single stoop.
+In daylight, wild eagles hunt for themselves every few minutes: a
+**rabbit** in the open, or a **fish** just under the surface, taken in a
+single stoop and **carried off in the talons**. With a nest, the eagle flies
+the meal home and feeds any **eaglets** there, which grow faster for it;
+without one, it lands on a lookout to eat.
+
+### Nest defence
+
+Wild eagles with **eggs or eaglets** won't let you near the nest. Come
+within 10 blocks and the parents screech and circle; the first two dives
+are bluffs that pull up just over your head, but stay close to the nest
+and the next ones hit. Back off and they leave you alone.
 
 ---
 
@@ -86,6 +105,15 @@ Eagles fly like birds rather than like a vanilla flying mob:
 - **Thermals.** With nothing to do, an eagle circles wide and climbs over
   its territory, glides off to the next thermal, and now and then comes
   down to rest on its nest or a high lookout.
+- **Ridge soaring.** Over a steep mountainside it rides the updraft
+  instead, beating back and forth along the slope just above the crest.
+- **Day and night.** Eagles fly in good daylight. At dusk a roaming eagle
+  heads for its nest or a high lookout and **roosts** there till morning,
+  head tucked back over its shoulder; any eagle standing still at night
+  dozes off the same way. In the rain they come down and wait it out; in a
+  thunderstorm they shelter under a tree's leaves.
+- **What it carries shows**: prey, a fish, or a bundle of fetched arrows
+  hangs from its talons.
 - **Landings.** It comes in on a long glide and flares its wings to touch
   down exactly, on a perch, a nest or a fence post.
 
@@ -100,10 +128,11 @@ A craftable utility item for remote control of your eagles.
 - **Open mode**: leave the whistle unbound. It addresses any tamed
   eagle of yours within range.
 
-Right-click in air to **recall**: the eagle drops what it's doing (a hunt,
-a perch, a fetch, though it still brings back any arrows it picked up)
-and comes straight in to land beside you. Sneak-right-click on the
-ground to toggle fetch mode for the addressed eagle(s).
+- **Right-click in air** cycles the addressed eagles' **orders**: fetch and
+  guard, fetch only, guard only, neither.
+- **Sneak + right-click in air** **recalls** them: each drops what it's doing
+  (a hunt, a perch, a fetch, though it still brings back any arrows it picked
+  up) and comes straight in to land beside you.
 
 ---
 
