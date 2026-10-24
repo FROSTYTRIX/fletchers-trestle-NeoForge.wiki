@@ -48,7 +48,7 @@ On the platform stand **three Emplacements**, one still holding a worn crossbow,
 * Windswept hills, forests and gravelly hills
 * Savannas and savanna plateaus
 
-It uses random spread placement with **spacing 40 / separation 15**: rarer than a Fletcher's Camp. Its stonework comes out mossy and cracked in a different pattern each time.
+It uses random spread placement with **spacing 36 / separation 12**, rarer than a Fletcher's Camp, and only stands on **level, dry ground**: a spot where the ground under it rises or falls by more than 3 blocks, or has water on it, is skipped, so you'll find towers on hilltops and plateaus rather than half-buried in a slope. Its stonework comes out mossy and cracked in a different pattern each time.
 
 ### What's inside
 * **Platform chest:** always a **Mechanical Trigger**; one of a random **modular crossbow** or **modular bow**, a **Leather Quiver** or an **Iron Quiver**; then a mix of arrows, flax, flax string, stripped spruce logs, spruce planks, bread, iron, emeralds, maybe a spyglass and, rarely, an **Eagle Egg**.
@@ -68,3 +68,4 @@ Finding one earns **The High Ground**.
 * **Loot table:** `fletcherstrestle:chests/ranger_watchtower`
 * **Biome tag:** `#fletcherstrestle:has_structure/ranger_watchtower`
 * **Weathering:** processor list `fletcherstrestle:ranger_watchtower`
+* **Structure type:** `fletcherstrestle:level_jigsaw` (see [Modpack Integration](Modpack-Integration))

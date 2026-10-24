@@ -253,7 +253,21 @@ prices, and the rope block that `deploy_rope` uses.
 | Warden repairs | item tag `minecraft:planks` |
 | Warden looks | by log name for the eleven vanilla woods, else the closest map colour; textures in `textures/entity/garrison_golem/` |
 | Emplacement targets | entity type tags `fletcherstrestle:garrison_targets` / `garrison_ignores` |
-| Emplacement range and cone, warden radius | server config `[garrison]` |
+| Emplacement range and cone, warden radius | server config `[garrison]` (range is measured across the ground) |
+| Structure biomes | tags `fletcherstrestle:has_structure/fletchers_camp` and `has_structure/ranger_watchtower` |
+| Structure rarity | structure sets `fletcherstrestle:fletchers_camp` and `ranger_watchtower` |
+| Structure loot | loot tables `fletcherstrestle:chests/fletchers_camp` and `chests/ranger_watchtower` |
+| Watchtower weathering | processor list `fletcherstrestle:ranger_watchtower` |
+| Sounds | every sound event is in `assets/fletcherstrestle/sounds.json`: replace or retune any of them from a resource pack |
+
+### Level ground: `fletcherstrestle:level_jigsaw`
+The Ranger's Watchtower uses this structure type: every field of
+`minecraft:jigsaw`, plus `footprint_radius` (default 5) and
+`max_height_difference` (default 3). It checks the ground on a 3x3 grid that
+many blocks either side of the structure's middle and skips the spot if the
+ground rises or falls by more than `max_height_difference`, or if any of it is
+under water, so a building never ends up half-buried on a hillside. It works
+for any single-building jigsaw structure.
 
 ---
 
