@@ -45,6 +45,21 @@ feeding has a 30% chance). A tamed eagle:
 
 ---
 
+## Care
+
+- **Healing.** Feed a hurt eagle raw rabbit (heals 3 hearts) or fish (2 hearts).
+  A hurt eagle always eats to heal first; only a healthy one goes into love mode.
+- **Injury.** Below 30% health an eagle **can't fly**: it glides down, one wing
+  hanging loose, and limps along the ground at half speed. Its owner is told
+  once. A tame eagle stays grounded until you feed it back up; a wild one
+  mends slowly on its own.
+- **Moulting.** Every 5 to 10 minutes a tame eagle sheds a **brown feather**
+  (wild ones about half as often): a slow, free source of fletching.
+- **Dropping prey.** Hit in the air, an eagle lets go of whatever it's
+  carrying: prey, a fish, or the arrows it was fetching.
+
+---
+
 ## Fetch mode
 
 The headline ability: a tamed eagle picks up arrows you've shot and
