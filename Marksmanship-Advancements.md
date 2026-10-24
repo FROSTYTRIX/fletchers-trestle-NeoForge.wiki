@@ -12,6 +12,7 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 | **Pull Up a Trestle** | Assemble your first Modular Bow. |
 | **Good as New** | Restring a bow or crossbow at the Fletching Table. |
 | **Wind It Up** | Build a Bolt Warden from a T of stripped logs and a Mechanical Trigger ([The Garrison](The-Garrison)). |
+| **Field of Fire** *(challenge)* | Have a Bolt Warden you built, with three or more posts to man, shoot down a captain ([The Garrison](The-Garrison)). |
 | **Death From Above** | Mark a mob through a spyglass and let your eagle finish it with a stoop. |
 | **Wingman** *(challenge)* | Fly 1000 blocks on an elytra with your eagle at your wing. |
 | **Growing Up** | Feed an eaglet. |

@@ -249,7 +249,9 @@ prices, and the rope block that `deploy_rope` uses.
 | Garland strings | item tag `fletcherstrestle:garland_strings` |
 | Bolt Warden body blocks | block tag `fletcherstrestle:garrison_golem_body` |
 | What winds a warden up | item tag `fletcherstrestle:mechanisms` |
-| Warden drops | loot table `fletcherstrestle:entities/garrison_golem` |
+| Warden drops | loot table `fletcherstrestle:entities/garrison_golem` (the trigger), plus two of the logs it was built from |
+| Warden repairs | item tag `minecraft:planks` |
+| Warden looks | by log name for the eleven vanilla woods, else the closest map colour; textures in `textures/entity/garrison_golem/` |
 | Emplacement targets | entity type tags `fletcherstrestle:garrison_targets` / `garrison_ignores` |
 | Emplacement range and cone, warden radius | server config `[garrison]` |
 
