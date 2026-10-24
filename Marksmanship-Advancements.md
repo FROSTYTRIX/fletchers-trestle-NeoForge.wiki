@@ -16,6 +16,7 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 | **Wingman** *(challenge)* | Fly 1000 blocks on an elytra with your eagle at your wing. |
 | **Growing Up** | Feed an eaglet. |
 | **Keep Your Distance** | Get struck by an eagle defending its nest, and live. |
+| **Looking Sharp** | Set your eagle's feathers with honeycomb wax. |
 | **Quiver Starter** | Fletch a Modular Arrow. |
 | **Everything on Tap** | Get a Quiver and carry more than one kind of arrow. |
 | **The Gunsmith** | Build a Crossbow Bench. |

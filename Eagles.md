@@ -55,6 +55,9 @@ feeding has a 30% chance). A tamed eagle:
   mends slowly on its own.
 - **Moulting.** Every 5 to 10 minutes a tame eagle sheds a **brown feather**
   (wild ones about half as often): a slow, free source of fletching.
+- **Waxing.** Use a **honeycomb** on your eagle to set its feathers, like
+  waxing copper: no more moulting. A waxed eagle gives off the odd wax
+  sparkle. Rain, a swim or a splash from a water bucket washes it out.
 - **Dropping prey.** Hit in the air, an eagle lets go of whatever it's
   carrying: prey, a fish, or the arrows it was fetching.
 
