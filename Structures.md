@@ -36,3 +36,35 @@ The camp's chest rolls from a loot table tuned for a fletcher just getting start
 * **Biome tag:** `#fletcherstrestle:has_structure/fletchers_camp`
 
 Modpack makers can tune the rarity (the structure set's `spacing`/`separation`), the biome list (the `has_structure` tag), and the loot via datapack overrides.
+
+## Ranger's Watchtower
+An abandoned rangers' lookout: a stone base with arrow slits and a bunk room, a tall timber trestle climbed by a ladder up its middle post, and a railed platform under a hipped roof, about 27 blocks tall. An eagle has nested on the peak.
+
+On the platform stand **three Emplacements**, one still holding a worn crossbow, and the unwound body of a **Bolt Warden**: a T of stripped spruce logs. The chest beside it always holds a **Mechanical Trigger**, so you can wind the warden back up and put the old post to work (see [The Garrison](The-Garrison)). A trapdoor closes the ladder hole so a warden can't fall through.
+
+### Where it generates
+* Forests and taigas (`#minecraft:is_forest`, `#minecraft:is_taiga`)
+* Meadows, plains and sunflower plains
+* Windswept hills, forests and gravelly hills
+* Savannas and savanna plateaus
+
+It uses random spread placement with **spacing 40 / separation 15**: rarer than a Fletcher's Camp. Its stonework comes out mossy and cracked in a different pattern each time.
+
+### What's inside
+* **Platform chest:** always a **Mechanical Trigger**; one of a random **modular crossbow** or **modular bow**, a **Leather Quiver** or an **Iron Quiver**; then a mix of arrows, flax, flax string, stripped spruce logs, spruce planks, bread, iron, emeralds, maybe a spyglass and, rarely, an **Eagle Egg**.
+* **Platform barrel:** vanilla fletcher's house loot.
+* **Bunk room barrel:** vanilla taiga house loot.
+
+Finding one earns **The High Ground**.
+
+### Finding & testing
+```
+/locate structure fletcherstrestle:ranger_watchtower
+/place structure fletcherstrestle:ranger_watchtower
+```
+
+### Technical details
+* **Structure:** `fletcherstrestle:ranger_watchtower`
+* **Loot table:** `fletcherstrestle:chests/ranger_watchtower`
+* **Biome tag:** `#fletcherstrestle:has_structure/ranger_watchtower`
+* **Weathering:** processor list `fletcherstrestle:ranger_watchtower`

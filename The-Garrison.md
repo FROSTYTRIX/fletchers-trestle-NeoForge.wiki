@@ -65,6 +65,10 @@ An iron-banded wooden trestle with a turntable. The crossbow lies in a cradle on
 * Bolts can be **picked back up**: the ammunition was yours.
 * Kills give **no archery XP**: the warden is the shooter.
 
+## 🗼 In the wild
+
+**Ranger's Watchtowers** stand in forests, taigas, hills and savannas: an old post with three emplacements on its platform and the unwound T of a Bolt Warden beside a chest that always holds a Mechanical Trigger. See [Structures](Structures).
+
 ## 🏆 Advancements
 
 | Advancement | How |
