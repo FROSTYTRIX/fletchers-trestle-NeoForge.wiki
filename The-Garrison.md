@@ -25,7 +25,7 @@ An iron-banded wooden trestle with a turntable. The crossbow lies in a cradle on
 | **Recipe** | Iron ingot on top; iron, log, iron; log, empty, log |
 | **Facing** | The way you look when you place it: the middle of its firing cone |
 | **Cone** | 45° either side of the facing |
-| **Range** | 16 blocks, 32 with a Scope fitted |
+| **Range** | 16 blocks, 32 with a Scope fitted, measured across the ground: a post up a wall or tower reaches as far, up to 32 blocks above or below it |
 
 * **Right-click with a crossbow** to mount it (modular or vanilla).
 * **Right-click with a quiver** to fit its ammunition, and **with arrows** to top the quiver up.
@@ -40,7 +40,7 @@ An iron-banded wooden trestle with a turntable. The crossbow lies in a cradle on
 * When a hostile mob enters a loaded post's cone and the post can see it, a warden **winds itself up** for a moment, then **runs to that post**. Its eyes and heart glow while it's on duty.
 * If more than one post has the shot, it goes to the nearest, but a **Scope** counts for a far target and a **Magazine** for a crowd of three or more.
 * At the post it stands behind the crossbow and **shuffles round as it traverses**. It cranks the reload at the **crossbow's own charge time**, so tuning and Quick Charge make a faster post. A **Magazine** loads several bolts and fires them in a burst.
-* It leads moving targets and aims high enough to cover the drop.
+* It leads moving targets and aims high enough to cover the drop. The crossbow tilts up to 80° up or down.
 * A target that steps out of the cone is followed with the crossbow pinned at its limit, and if another post can take the shot, the warden **runs over to it**.
 * **Out of bolts**, it shrugs, puffs smoke from its key and moves on to the next loaded post. If every post is dry, it stands by. A crossbow that's still loaded gets its last shot first.
 * With nothing left to shoot at, it stands down after a few seconds.
