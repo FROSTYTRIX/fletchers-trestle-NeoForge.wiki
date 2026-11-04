@@ -35,6 +35,15 @@ Open the **Fletcher's Trestle** tab in the vanilla Advancements screen (`L`) to 
 | **A Master's Touch 🏅** | Unlock a capstone at the tip of a maxed skill branch. |
 | **Two of Three** | Own two capstones. |
 | **Falconry** | Tame an eagle. |
+| **Game Trail** | Bring down game with an arrow ([The Hunt](The-Hunt)). |
+| **Leaf and Linen** | Wear a Hunter's Hood and a Hunter's Cloak. |
+| **Never Saw It Coming** | Sneak in hunting garb and shoot something that hasn't marked you. |
+| **On the Wing** | Bring down a flushed pheasant in flight with an arrow. |
+| **On the Podium** | Win a medal at a Range Post ([Tournaments](Tournaments)). |
+| **Gold Standard** | Win gold in a tournament. |
+| **Perfect End** *(challenge)* | Put all three arrows of an end in the gold 10. |
+| **Robin Hood** *(challenge)* | Land an arrow right on one already in the target. |
+| **Local Hero** | Beat a village's tournament record. |
 
 ## 🪵 The workshop
 
