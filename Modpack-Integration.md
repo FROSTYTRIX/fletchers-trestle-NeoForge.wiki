@@ -258,6 +258,7 @@ prices, and the rope block that `deploy_rope` uses.
 | Structure rarity | structure sets `fletcherstrestle:fletchers_camp` and `ranger_watchtower` |
 | Structure loot | loot tables `fletcherstrestle:chests/fletchers_camp` and `chests/ranger_watchtower` |
 | Watchtower weathering | processor list `fletcherstrestle:ranger_watchtower` |
+| Village ranges | template pools `fletcherstrestle:additions/minecraft/village/<style>/terminators` (and `zombie/terminators` for desert and savanna), weight 1 against vanilla's four street caps: override with other weights, or with an empty `elements` list to stop them (the desert pools also carry a second copy of desert's two caps) |
 | Sounds | every sound event is in `assets/fletcherstrestle/sounds.json`: replace or retune any of them from a resource pack |
 
 ### Level ground: `fletcherstrestle:level_jigsaw`
@@ -268,6 +269,17 @@ many blocks either side of the structure's middle and skips the spot if the
 ground rises or falls by more than `max_height_difference`, or if any of it is
 under water, so a building never ends up half-buried on a hillside. It works
 for any single-building jigsaw structure.
+
+### Adding to other pools: `fletcherstrestle:additions/...`
+When the server starts, every template pool named
+`fletcherstrestle:additions/<namespace>/<path>` has its elements appended, with
+their weights, to the pool `<namespace>:<path>`. That's how the archery range
+joins the vanilla village street caps without replacing them, and a datapack
+can do the same to put it into another mod's villages, e.g.
+`data/fletcherstrestle/worldgen/template_pool/additions/somemod/village/terminators.json`.
+Mind the size: a village house must fit inside the bounding box of the street
+piece it hangs off (at most 17 blocks deep), while a street's own connectors
+point out of its box, so a big building belongs at a street's end.
 
 ---
 
