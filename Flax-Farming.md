@@ -37,7 +37,8 @@ The **Fletcher's Camp** chest also stocks **Flax** and **Flax String**: see [[St
 ## 🚜 Cultivation
 1. **Planting:** Right-click **Flax Seeds** on tilled Farmland.
 2. **Growth:** Flax grows through 9 distinct stages (0–8). It requires adequate light, a nearby water source, and 2 blocks of air above the farmland to progress efficiently.
-3. **Harvesting:** Once the plant reaches its final height (Stage 8), breaking it will yield **Flax** and additional **Flax Seeds**. the final height 
+3. **Harvesting:** Once the plant reaches its final height (Stage 8), breaking it will yield **Flax** and additional **Flax Seeds**.
+4. **Seasons:** with **[Serene Seasons](https://modrinth.com/mod/serene-seasons)**, flax is a **spring and summer** crop. Out of season it grows slowly, not at all, or breaks, as that mod's `out_of_season_crop_behavior` is set.
 
 ## 🧵 Usage
 ### 🔨Processing
