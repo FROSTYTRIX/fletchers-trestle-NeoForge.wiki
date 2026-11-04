@@ -96,7 +96,7 @@ struck. It gives up after a minute, or once the target dies.
 ### Wild hunting
 
 In daylight, wild eagles hunt for themselves every few minutes: a
-**rabbit** in the open, or a **fish** just under the surface, taken in a
+**rabbit** or a **pheasant** in the open, or a **fish** just under the surface, taken in a
 single stoop and **carried off in the talons**. With a nest, the eagle flies
 the meal home and feeds any **eaglets** there, which grow faster for it;
 without one, it lands on a lookout to eat.
