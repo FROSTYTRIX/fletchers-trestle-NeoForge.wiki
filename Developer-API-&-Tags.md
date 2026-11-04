@@ -35,10 +35,15 @@ Other tags:
 | `fletcherstrestle:mechanisms` (item) | Fits the Crossbow Bench's trigger slot and winds up a Bolt Warden |
 | `fletcherstrestle:quivers` (item) | Every quiver |
 | `fletcherstrestle:enchantable/quiver` (item) | What Gathering and Sorting go on (holds `#quivers`) |
-| `minecraft:dyeable` (item) | The mod adds its quivers and the modular bow: dye recipe and cauldron wash, as for leather armour |
+| `minecraft:dyeable` (item) | The mod adds its quivers, the modular bow and the hunting garb: dye recipe and cauldron wash, as for leather armour |
 | `fletcherstrestle:garrison_golem_body` (block) | Blocks a Bolt Warden is built from (stripped logs and woods) |
 | `fletcherstrestle:garrison_targets` (entity type) | Shot by emplacements even though they aren't hostile |
 | `fletcherstrestle:garrison_ignores` (entity type) | Never shot by emplacements |
+| `fletcherstrestle:game` (entity type) | Game: the antler head's bonus applies (deer, pheasants, rabbits, goats, hoglins) |
+| `fletcherstrestle:hunting_garb` (item) | Head or chest pieces that conceal a hunter, half each |
+| `fletcherstrestle:eagle_food` (item) | Tames, heals and breeds an eagle (raw rabbit, cod, salmon, venison, pheasant) |
+| `fletcherstrestle:deer_food`, `pheasant_food` (item) | Tempts and breeds deer, pheasants |
+| `fletcherstrestle:has_spawn/deer`, `has_spawn/pheasant` (biome) | Where they spawn |
 
 ---
 
