@@ -94,8 +94,10 @@ Other components used:
 
 ## 🪄 Custom registry: `MaterialEffectType`
 
-The effect vocabulary itself is **extensible** via a custom NeoForge
-registry. A companion mod can register new effect types:
+The effect vocabulary itself is **extensible** via a custom registry, on
+both loaders. A companion mod can register new effect types (NeoForge shown;
+on Fabric, `Registry.register` into `ModMaterialEffectTypes.REGISTRY` while
+your mod initialises):
 
 ```java
 public static final DeferredRegister<MaterialEffectType<?>> EFFECT_TYPES =

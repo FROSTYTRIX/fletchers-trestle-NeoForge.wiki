@@ -283,6 +283,25 @@ point out of its box, so a big building belongs at a street's end.
 
 ---
 
+## On Fabric
+
+The Fabric jar reads the same datapacks: materials, attachments, data maps,
+tags, recipes, loot tables, structures, pools and sounds all work the same way.
+Three things differ:
+
+* **Loot modifiers** (`data/<ns>/loot_modifiers`: flax and seeds in chests and
+  grass, coloured parrot feathers, Trial Chamber loot) become extra pools on
+  their loot tables, read from the mod's own files. Overriding those files in
+  a datapack changes nothing on Fabric: edit the loot tables themselves.
+* **Biome modifiers**: deer and pheasant spawns and eagle nests are added in
+  code. The biome tags `#fletcherstrestle:has_spawn/deer`, `has_spawn/pheasant`
+  and `has_eagle` still decide where.
+* **Resource conditions**: files gated with `neoforge:conditions` get a matching
+  `fabric:load_conditions` in the Fabric jar. In your own files, write both if
+  the pack runs on both loaders.
+
+Worn quivers use Trinkets (`#trinkets:chest/back`) instead of Curios.
+
 ## Sanity checklist
 
 Adding a material to your pack:

@@ -32,7 +32,7 @@ The Steam Box must be placed **directly over a heat source** to function, and it
 ## Automation & Compatibility
 The Steam Box was built to play nicely with tech and automation mods.
 
-* **Water tank (fluid capability):** The internal tank is a standard NeoForge fluid handler that **only accepts water**. Pipes, pumps, and tanks from other mods can fill it automatically: no bucket required.
+* **Water tank (fluid capability):** The internal tank is a standard fluid tank on both loaders (a NeoForge fluid handler, a Fabric fluid storage) that **only accepts water**. Pipes, pumps, and tanks from other mods can fill it automatically: no bucket required.
 * **Hopper / pipe input:** A hopper (above or beside) or any item pipe can feed **Rough Limbs** straight into the box. The input only accepts valid steamable limbs, so it won't get clogged with the wrong item.
 * **Output:** Finished limbs pop out on top (the heat source occupies the space below), where a hopper minecart or collection system can pick them up.
 * **Comparator output:** Place a Redstone Comparator against the box to read its **water level** as a signal of 0 (empty) to 15 (full).

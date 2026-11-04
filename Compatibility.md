@@ -2,6 +2,18 @@
 
 > Fletcher's Trestle ships optional integrations with several popular utility mods. Each one activates only when that mod is installed: no hard dependencies.
 
+## 🧵 NeoForge and Fabric
+The mod runs on both loaders, with the same content and the same config files. A few integrations differ:
+
+| | NeoForge | Fabric |
+|---|---|---|
+| Worn quivers | [Curios](https://modrinth.com/mod/curios) back slot | [Trinkets](https://modrinth.com/mod/trinkets) back slot |
+| JEI, Jade, WTHIT, Patchouli | ✅ | ✅ |
+| TheOneProbe | ✅ | (no Fabric version) |
+| In-game config screen | Mods screen → Config | [Mod Menu](https://modrinth.com/mod/modmenu) → Config |
+
+On Fabric the mod needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port).
+
 ## 🔍 Just Enough Items (JEI)
 JEI displays custom tabs for the mod-specific mechanics:
 
@@ -13,7 +25,7 @@ JEI displays custom tabs for the mod-specific mechanics:
 **Pro-Tip:** Hover over a component (like a **Wood Riser**) in JEI and press `U` (default) to see every modular recipe that component can be used in.
 
 ## 🛠️ Jade / TheOneProbe / WTHIT
-All three "what am I looking at" tooltip mods are supported. Pointing at a **Steam Box** shows:
+All three "what am I looking at" tooltip mods are supported (TheOneProbe on NeoForge only, as it has no Fabric version). Pointing at a **Steam Box** shows:
 
 * its **water tank** and current **contents** (through each mod's built-in fluid/inventory providers), and
 * a **live status line**: *Steaming: 42%*, *Steaming paused: no heat below*, *Steaming paused: needs water*, or *Idle*.
@@ -29,8 +41,8 @@ potions made of custom effects work like any other:
   back out of the vat are still Combined Potions.
 * Any mod that adds potions through the vanilla system works the same way.
 
-## 🎒 Curios
-Quivers fit Curios' **back** slot (Fletcher's Trestle gives players one). Bows and crossbows draw from a worn quiver before anything else, the quiver HUD and scroll key follow it, Gathering fills it, and it hangs on your back where everyone can see it. See [[The Quiver]]. Curios is optional: without it, quivers live in your inventory as before.
+## 🎒 Curios (NeoForge) and Trinkets (Fabric)
+Quivers fit Curios' **back** slot on NeoForge, or Trinkets' **back** slot on Fabric (Fletcher's Trestle gives players one). Bows and crossbows draw from a worn quiver before anything else, the quiver HUD and scroll key follow it, Gathering fills it, and it hangs on your back where everyone can see it. See [[The Quiver]]. Both are optional: without them, quivers live in your inventory as before.
 
 ## 🌦️ Serene Seasons
 Flax is a **spring and summer** crop (block and item tags `sereneseasons:spring_crops` and `summer_crops`). What happens out of season is Serene Seasons' own `out_of_season_crop_behavior` setting.
@@ -44,7 +56,7 @@ Flax is a **spring and summer** crop (block and item tags `sereneseasons:spring_
 Tested with Apotheosis 8.5.4: modular bows and crossbows fall in its **bow** loot category, so they roll affixes and sockets at the Reforging Table and in loot, and fire as usual once reforged. Nothing to set up.
 
 ## 🔧 Tech & automation mods
-Because the **Steam Box** and **Dipping Vat** expose standard NeoForge capabilities, fluid pipes/pumps and item conduits from tech mods can interact with them directly:
+Because the **Steam Box** and **Dipping Vat** expose their tanks and slots the standard way on each loader (NeoForge capabilities, Fabric's Transfer API), fluid pipes/pumps and item conduits from tech mods can interact with them directly:
 
 * The Steam Box tank accepts **water only**; the Dipping Vat accepts **water or its own potion fluid**.
 * Hoppers and item pipes can feed Rough Limbs into the Steam Box.
