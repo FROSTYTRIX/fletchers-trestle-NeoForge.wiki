@@ -69,3 +69,19 @@ Finding one earns **The High Ground**.
 * **Biome tag:** `#fletcherstrestle:has_structure/ranger_watchtower`
 * **Weathering:** processor list `fletcherstrestle:ranger_watchtower`
 * **Structure type:** `fletcherstrestle:level_jigsaw` (see [Modpack Integration](Modpack-Integration))
+
+## Village Archery Range
+Not a structure of its own: a village building, built in the village's style (plains, savanna, taiga, snowy and desert, and zombie villages too). Where a street ends, a roofed shed holds a **Range Post** on its shooting line, a **fletching table**, a bench and a chest, and a villager who takes the table and becomes its Fletcher; behind it a fenced lane runs out of the village to **three Archery Targets** at 14, 25 and 35 blocks and a straw backstop, lit by lanterns. See [Tournaments](Tournaments) for what the post does.
+
+### Where it generates
+At the end of a village street, in about half of all villages, wherever the land beyond the street is free for its 42-block lane.
+
+### What's inside
+* **Chest:** vanilla fletcher's house loot.
+* **A villager**, who takes the fletching table and becomes the range's Fletcher (a zombie fletcher in desert and savanna zombie villages).
+* **Fletching table**, so a villager can take it as a workstation.
+
+### Technical details
+* **Templates:** `fletcherstrestle:village/<style>/archery_range` (and `archery_range_zombie` for desert and savanna)
+* **Added to:** vanilla's street caps, the pools `minecraft:village/<style>/terminators` (and `zombie/terminators` for desert and savanna), through the pools `fletcherstrestle:additions/...` (see [Modpack Integration](Modpack-Integration))
+* **Size:** 11 x 8 x 42. Too long for a house slot (a house has to fit inside the street piece it hangs off), so it caps a street instead.
