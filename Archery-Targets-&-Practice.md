@@ -7,6 +7,7 @@ The mod enhances the standard target block with a dedicated tracking system.
 
 * **Interaction:** Right-click the target to open a **Shot Record** GUI.
 * **Data Tracking:** Displays the accuracy (ring hit) and approximates the damage dealt.
+* **Tournaments:** set a **Range Post** in front of your targets to shoot scored rounds for medals and prizes. See [[Tournaments]].
 
 ## 🧱 Heavy Dummy
 A high-durability entity used to test weapon damage and the **Bleed** effect.
