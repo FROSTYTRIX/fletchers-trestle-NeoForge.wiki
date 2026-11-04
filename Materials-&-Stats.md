@@ -51,8 +51,10 @@ These traits travel with **any** arrow the bow fires, vanilla arrows included, a
 | **Spider String** | 1.0x | 1 | None |
 | **Flax String** | 0.85x | 1 | Shaky |
 | **High Tension**| 1.4x | 2 | None |
+| **Sinew** | 1.2x | 1 | Damp |
 
 **Shaky**: If the draw is held for too long, the player gets shaky aim.
+**Damp**: Slackens in rain or water: while you're wet, shots leave at 80% speed. Sinew comes from deer, see [[The Hunt]].
 **Flax** is farmable and fully renewable, so it trades raw power (and that shaky overdraw) for convenience: grow it by the stack instead of hunting spiders.
 
 ## 🎯 Modular Arrow Components
@@ -68,6 +70,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 | **Barbed Tip** | 1x | Puller |
 | **Resonance Tip** | 1x | Resonance |
 | **Weighted Blunt**| 1.05x | Distance |
+| **Antler** | 1x | Hunts Game |
 | **Weighted Hook**| 0.5x | Grappling |
 | **Trailing Rope**| 0.3x | Rope |
 | **Glass Vial** | 0.4x | Potion Payload |
@@ -78,6 +81,7 @@ An arrow's flight path, damage, and utility are determined by the combination of
 **Puller**: Pulls the entity hit toward the shooter.
 **Resonance**: Deals 30% of the initial damage after a delay of 1 second.
 **Distance**: For each block travelled, the arrow deals 1% more damage.
+**Hunts Game**: 1.5x damage against game: deer, pheasants, rabbits, goats and hoglins (the `#fletcherstrestle:game` entity tag). Antlers drop from bucks, see [[The Hunt]].
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
 **Rope**: If the arrow lands on the bottom of a block, it will place up to 20 rope blocks, allowing for easy vertical movement. Beware of the time, as it will only last 30 seconds. If broken, the rope won't drop itself.
 **Potion Payload**: Dip the empty Glass-Vial arrow in a Dipping Vat filled with any potion to tip it with that potion. On hit, the vial shatters and splashes the potion onto whatever it struck. See the [[Glass Vial Potion Arrows]] page for the full flow.
@@ -121,6 +125,7 @@ Fletchings control the arrow's "Drag" (how fast it slows down in the air) and it
 | **Bound** | 1x | Recovery |
 | **Vex** | 1x | Ghostly |
 | **Coloured Feathers** (Red, Blue, Green, Cyan, Light Gray, Brown) | 1.0x | None |
+| **Pheasant Feather** | 0.9x | None |
 
 
 **Homing**: Will (partially) home toward the aimed entity.
