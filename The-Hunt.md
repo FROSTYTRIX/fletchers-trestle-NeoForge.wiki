@@ -21,7 +21,18 @@ Wolves set them off too, and so does anything that hurts one of them. **Sneaking
 | **Venison** | Raw 3 hunger; cooked (furnace, smoker, campfire) 8. *Temp texture.* |
 | **Leather** | 0 to 2 |
 | **Sinew** | 0 to 2: a bowstring. *Temp texture.* |
-| **Antler** | Bucks only, 1 to 2: an arrowhead, or 3 bone meal |
+| **Antler** | Bucks only, 1 to 2: an arrowhead, 3 bone meal, or a [trophy](#-trophies) |
+
+### 🦴 Trophies
+
+Use an antler on the ground or a wall to set it down:
+
+| | One antler | Two antlers |
+|---|---|---|
+| **Ground** | Lies on its side, like a shed | A rack on its skull cap, set up like a rack on a shelf, facing you |
+| **Wall** | Shown flat on the wall | A rack on a felt skull cap, standing out from the wall like a mounted buck |
+
+Use a second antler on one to make the pair. Use any **planks** on a wall mount to back it with a plaque in that wood (modded woods too); an **axe** takes the plaque off and gives the plank back. Breaking a mount drops its antlers and its plank.
 
 ## 🐦 Pheasants
 
@@ -36,7 +47,7 @@ A flushed bird in flight is a hard shot: bring one down for **On the Wing**.
 | **Pheasant feather** | 1 to 3: a fletching, or a garland feather |
 | **Pheasant** | Raw 2 hunger; cooked 6. *Temp texture.* |
 
-Venison and pheasant are **eagle food** (taming, healing, breeding), and wild eagles hunt pheasants for themselves. See [[Eagles]].
+Venison and pheasant are **eagle food** (taming, healing, breeding), and wild eagles hunt pheasants for themselves. See [[Eagles]]. They're **wolf food** too, and with Farmer's Delight they go into its kitchen (see [[Compatibility]]).
 
 ## 🏹 What the game gives you
 
