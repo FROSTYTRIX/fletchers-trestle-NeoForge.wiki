@@ -29,6 +29,20 @@ potions made of custom effects work like any other:
   back out of the vat are still Combined Potions.
 * Any mod that adds potions through the vanilla system works the same way.
 
+## 🎒 Curios
+Quivers fit Curios' **back** slot (Fletcher's Trestle gives players one). Bows and crossbows draw from a worn quiver before anything else, the quiver HUD and scroll key follow it, Gathering fills it, and it hangs on your back where everyone can see it. See [[The Quiver]]. Curios is optional: without it, quivers live in your inventory as before.
+
+## 🌦️ Serene Seasons
+Flax is a **spring and summer** crop (block and item tags `sereneseasons:spring_crops` and `summer_crops`). What happens out of season is Serene Seasons' own `out_of_season_crop_behavior` setting.
+
+## 🍳 Farmer's Delight
+* **Cutting board** (with a knife): pheasant → 2 Chicken Cuts + bone meal, cooked pheasant → 2 Cooked Chicken Cuts + bone meal, venison → 2 Minced Beef.
+* Pheasant counts as **chicken** (`c:foods/raw_chicken`, `c:foods/cooked_chicken`), so chicken soup, dumplings and the chicken sandwich take it; venison and pheasant count as **meat** (`c:foods/raw_meat`, `c:foods/cooked_meat`) for cabbage rolls, dog food and the barbecue stick.
+* Both are in `minecraft:meat`, so wolves eat them, Farmer's Delight or not.
+
+## ⚔️ Apotheosis
+Tested with Apotheosis 8.5.4: modular bows and crossbows fall in its **bow** loot category, so they roll affixes and sockets at the Reforging Table and in loot, and fire as usual once reforged. Nothing to set up.
+
 ## 🔧 Tech & automation mods
 Because the **Steam Box** and **Dipping Vat** expose standard NeoForge capabilities, fluid pipes/pumps and item conduits from tech mods can interact with them directly:
 
