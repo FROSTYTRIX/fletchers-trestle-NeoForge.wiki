@@ -32,5 +32,8 @@ A bow's durability comes from its riser. Two ways to keep it going:
 * **Photosynthesis** (enchantment): a wooden bow with Overworld limbs mends itself in daylight.
 * **Restringing** at the [[Fletching Table|The Fletching Table]]: works on any bow, metal risers included, and can swap the string type while you're at it.
 
+## Grip Wraps
+Dye a modular bow like leather armour (any number of dyes, which mix) and its grip is wrapped in that colour. The wrap shows in your hand, on a [[Weapon Rack|The Weapon Rack]] and when the bow is slung on your back. A water cauldron washes it off. Crossbows don't take a wrap.
+
 ## Sounds
 Bows creak as you draw (deeper for heavier limbs) and the release depends on the string: flax thrums, spider string twangs, high tension cracks. Pack authors can give their own strings a `release_sound`, see [[Modpack Integration]].

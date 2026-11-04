@@ -1,6 +1,6 @@
 # Enchantments
 
-> Fletcher's Trestle introduces six unique archery enchantments. Find them at the **enchanting table**, as books from **Librarians**, on the Fletcher's **enchanted modular weapons**, and in **Trial Chamber** vaults (see [[Out in the World]]).
+> Fletcher's Trestle introduces eight archery enchantments: six for bows and two for [[quivers|The Quiver]]. Find them at the **enchanting table**, as books from **Librarians**, on the Fletcher's **enchanted modular weapons**, and in **Trial Chamber** vaults (see [[Out in the World]]).
 
 ### 🌬️ Gale Force
 * **Max Level:** 3
@@ -25,6 +25,14 @@
 ### 💥 Follow Through
 * **Max Level:** 3
 * **Effect:** Consecutive hits build damage: **2% per hit per level**, capped at five hits, so a full run at level 3 lands roughly 30% harder. Any arrow that hits something other than a target resets the streak. The streak is tracked on the archer, so it rewards not missing rather than focusing a single enemy.
+
+### 🧲 Gathering
+* **Max Level:** 1 · **Goes on:** quivers
+* **Effect:** Arrows you pick up go **straight into the quiver**: loose ones on the ground, ones stuck where they landed, and the ones your eagle fetches. Whatever doesn't fit goes to your inventory as usual.
+
+### 🗂️ Sorting
+* **Max Level:** 1 · **Goes on:** quivers
+* **Effect:** The quiver keeps itself in order: **matching arrows merge** into one stack and loaded slots pack to the front, empty ones last. Scrolling skips empty slots, and the selection stays on the arrow it was on. It tidies when arrows go in or out, and when you close the quiver's screen.
 
 ### 🧪 Compatibility
 Most standard vanilla enchantments (Power, Punch, Flame) remain compatible with Modular Bows, though their effectiveness may scale differently based on the weapon's base stats.

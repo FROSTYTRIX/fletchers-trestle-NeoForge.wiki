@@ -33,6 +33,9 @@ Other tags:
 |-----|-----|
 | `fletcherstrestle:garland_strings` (item) | Strings a garland can be woven on |
 | `fletcherstrestle:mechanisms` (item) | Fits the Crossbow Bench's trigger slot and winds up a Bolt Warden |
+| `fletcherstrestle:quivers` (item) | Every quiver |
+| `fletcherstrestle:enchantable/quiver` (item) | What Gathering and Sorting go on (holds `#quivers`) |
+| `minecraft:dyeable` (item) | The mod adds its quivers and the modular bow: dye recipe and cauldron wash, as for leather armour |
 | `fletcherstrestle:garrison_golem_body` (block) | Blocks a Bolt Warden is built from (stripped logs and woods) |
 | `fletcherstrestle:garrison_targets` (entity type) | Shot by emplacements even though they aren't hostile |
 | `fletcherstrestle:garrison_ignores` (entity type) | Never shot by emplacements |

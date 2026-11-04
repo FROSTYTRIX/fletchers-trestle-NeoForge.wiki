@@ -12,6 +12,8 @@
 
 * `quiver_on_back` (default `true`, under `[rendering]`): show quivers on
   players' backs.
+* `bow_on_back` (default `true`, under `[rendering]`): sling a modular bow the
+  player isn't holding across their back.
 * **Quiver HUD Position** (`quiver_hud_x`, `quiver_hud_y`): adjust
   the X and Y coordinates of the Quiver ammo overlay on your screen.
 
