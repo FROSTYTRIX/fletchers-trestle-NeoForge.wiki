@@ -47,7 +47,7 @@ feeding has a 30% chance). A tamed eagle:
 
 ## Care
 
-- **Healing.** Feed a hurt eagle raw rabbit (heals 3 hearts) or fish (2 hearts).
+- **Healing.** Feed a hurt eagle raw rabbit, venison or pheasant (heals 3 hearts) or fish (2 hearts).
   A hurt eagle always eats to heal first; only a healthy one goes into love mode.
 - **Injury.** Below 30% health an eagle **can't fly**: it glides down, one wing
   hanging loose, and limps along the ground at half speed. Its owner is told
