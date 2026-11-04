@@ -21,6 +21,7 @@
 
 ### 🎯 Marksmanship *(2.1.0)*
 * [[Archery Skills]]
+* [[Tournaments]] *(2.9.0)*
 * [[Marksmanship Advancements]]
 * [[The Fletcher's Guide]]
 
@@ -31,12 +32,13 @@
 
 ### 🏕️ World
 * [[Out in the World]]
+* [[The Hunt]]
 * [[Structures]]
 * [[Villager Trades]]
 
 ### 🪶 Companions
 * [[Eagles]]
-* [[The Garrison]] *(2.7.0, WIP)*
+* [[The Garrison]] *(2.8.0)*
 
 ### 📜 Reference
 * [[Materials & Stats]]
