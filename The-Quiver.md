@@ -27,7 +27,7 @@ Every quiver dyes **like leather armour**: combine it with any number of dyes in
 Right-click while holding the Quiver to open its internal inventory. You can also input arrows the same way you would do a bundle. Arrows top up matching stacks before they take an empty slot.
 
 ### On your back
-The Quiver is designed to be kept in your inventory. (Curios/Bobbles compatibility WIP)
+Keep a quiver in your inventory, or, with **[Curios](https://modrinth.com/mod/curios)** installed, wear it in the **back** slot. Bows and crossbows draw from a worn quiver first, the HUD and the scroll key follow it, and Gathering fills it. A worn quiver shows on your back to every player; one in your inventory only shows on your own back, since other players' inventories aren't sent to you.
 
 The **selected arrow sticks out of the quiver**, fletching up, in your inventory and where it **hangs on your back** (mouth over the right shoulder), so other players can see your coloured feathers. A **modular bow you aren't holding is slung across your back** under it, grip wrap and all. A quiver or bow in your hand isn't also drawn on your back. Both are hidden under an elytra, sit clear of a chestplate, and can be turned off with `quiver_on_back` and `bow_on_back` in the client config.
 
