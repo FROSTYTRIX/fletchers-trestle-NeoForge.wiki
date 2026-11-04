@@ -21,7 +21,7 @@ naturally generated **Eagle Nests**. They aren't hostile to players.
 
 ## Taming
 
-Feed a wild eagle **raw rabbit, cod or salmon** until it bonds (each
+Feed a wild eagle **raw rabbit, cod, salmon, venison or pheasant** until it bonds (each
 feeding has a 30% chance). A tamed eagle:
 
 - **Keeps you company, falconry style.** While you're on the move it
