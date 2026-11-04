@@ -73,6 +73,15 @@ Under `[garrison]`:
 * `half_cone` (default `45`): degrees either side of its facing.
 * `home_radius` (default `16`): how far a Bolt Warden strays from where it was built, and how far from there it looks for emplacements.
 
+#### Hunt
+
+Under `[hunt]`:
+
+* `natural_spawning` (default `true`): whether deer and pheasants spawn
+  naturally. Spawn eggs work regardless.
+* `ambush_damage` (default `1.25`, 1 to 4): the damage multiplier for an
+  arrow loosed from hiding. See [[The Hunt]].
+
 #### Eagles
 
 * `natural_spawning` (default `true` since 2.3.0): master toggle for
