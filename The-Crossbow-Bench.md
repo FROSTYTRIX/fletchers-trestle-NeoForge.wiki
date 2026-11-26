@@ -31,7 +31,7 @@ Attachments are **data-driven** (`crossbow_attachment` datapack registry), so mo
 | Attachment | Type      | Made from        | Effect |
 |------------|-----------|------------------|--------|
 | **Scope**    | Optic     | Spyglass         | Aim-down-sights zoom, reduced sway and inaccuracy. Toggle with `V` (default). |
-| **Magazine** | Mechanism | `fletcherstrestle:magazine` | Loads multiple bolts and fires them one per click; reload takes longer. |
+| **Magazine** | Mechanism | `fletcherstrestle:magazine` | Loads 3 bolts and fires them one per click; reloading takes twice as long. |
 
 ### Crafting the Magazine
 

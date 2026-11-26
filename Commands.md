@@ -17,7 +17,8 @@ Build modular gear straight from the registries:
 * `lower_limb` builds a [[Composite Bows|composite]] from two woods. It ignores the
   `composite_bows` config, and tells you when the result could not be crafted.
 * Pass `none` as the crossbow's `attachment` to fit nothing and still reach the
-  arguments behind it.
+  arguments behind it. The attachment is fitted as the Crossbow Bench fits it: a
+  `bayonet` comes with its attack damage. An attachment that isn't registered is refused.
 * Material arguments **suggest** valid ids as you type.
 * For your own (`fletcherstrestle`) materials, type the **bare path** (e.g. `oak`, `bodkin_point`).
 * For materials from another datapack namespace, use the full `namespace:path` form.

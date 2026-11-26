@@ -16,6 +16,8 @@ To build a **Modular Bow**, place your components in the grid:
 * **Left Slot:** 1x Riser (Wood, Copper, or Iron)
 * **Right Slot:** 1x String (Flax String, String or High Tension String)
 
+Each part clunks into place as you set it in a slot.
+
 ### The Tuning Minigame
 When you begin assembly, a minigame will appear. Your goal is to click or release during the **"Sweet Spot"**.
 * **Precision:** your score becomes the weapon's **Tuning %**, shown in green on its tooltip. Higher tuning means a **faster draw** (and, on a crossbow, a faster reload). It doesn't change durability.

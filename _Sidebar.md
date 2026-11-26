@@ -21,11 +21,13 @@
 
 ### 🎯 Marksmanship *(2.1.0)*
 * [[Archery Skills]]
+* [[Horseback Archery]]
 * [[Tournaments]] *(2.9.0)*
 * [[Marksmanship Advancements]]
 * [[The Fletcher's Guide]]
 
-### 🧵 Decoration
+### 🧵 Building & Decoration
+* [[The Arrow Slit]]
 * [[Linen]]
 * [[The Weapon Rack]]
 * [[Nails & Garlands]]

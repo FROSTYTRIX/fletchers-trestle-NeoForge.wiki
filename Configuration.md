@@ -73,7 +73,16 @@ Under `[garrison]`:
 * `range` (default `16`): how far an emplacement shoots, in blocks.
 * `scoped_range` (default `32`): its range with a scope fitted.
 * `half_cone` (default `45`): degrees either side of its facing.
-* `home_radius` (default `16`): how far a Bolt Warden strays from where it was built, and how far from there it looks for emplacements.
+* `home_radius` (default `16`): how far a Bolt Warden strays from where it woke up, and how far from there it looks for emplacements.
+* `run_down` (default `true`): whether a warden's spring runs down. Off, a warden wound once keeps going and never turns back into a statue.
+* `spring_minutes` (default `120`): how many minutes a full spring lasts with nothing to do. Manning a post runs it down four times as fast.
+* `spring_bolts` (default `256`): how many bolts a full spring fires, on top of that.
+* `winding_minigame` (default `true`): skill checks while winding. Off, winding is a plain hold.
+* `retaliate` (default `true`): whether wardens shoot at a player who hurts them, their owner or one of their posts, for half a minute. Never their owner, players in creative or spectator, or anyone when the server has pvp off.
+* `teammates_are_owners` (default `true`): whether a warden treats its owner's teammates (vanilla teams, FTB Teams) as owners: it never shoots them and stands up for them too.
+* `on_sight_orders` (default `false`): for PvP servers, whether [Garrison Orders](The-Garrison#-garrison-orders) can have wardens shoot players on sight, as they do hostile mobs: the foes the orders name, or everyone they don't. Off, wardens still spare the friends the orders name, and shoot players only when they attack.
+
+See [The Garrison](The-Garrison) for how these play out.
 
 #### Hunt
 

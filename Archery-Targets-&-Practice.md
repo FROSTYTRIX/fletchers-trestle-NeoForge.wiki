@@ -7,6 +7,7 @@ The mod enhances the standard target block with a dedicated tracking system.
 
 * **Interaction:** Right-click the target to open a **Shot Record** GUI.
 * **Data Tracking:** Displays the accuracy (ring hit) and approximates the damage dealt.
+* **Sound:** every hit thunks into the straw, and a centre hit rings a bell that the archer hears however far back they stand.
 * **Tournaments:** set a **Range Post** in front of your targets to shoot scored rounds for medals and prizes. See [[Tournaments]].
 
 ## 🧱 Heavy Dummy

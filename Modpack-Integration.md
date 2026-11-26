@@ -92,6 +92,15 @@ Turns a bare `fletcherstrestle:modular_bow` or `modular_crossbow` in any loot ta
 { "function": "fletcherstrestle:random_assembly", "min_tuning": 0.6, "max_tuning": 0.95, "limbs": ["pale_oak"] }
 ```
 
+### Random parts: `#fletcherstrestle:never_random`
+The Fletcher's trades (arrows, bows, crossbows) and `random_assembly` pick from every registered material, so your materials turn up there on their own. A part tagged `#fletcherstrestle:never_random` is left out. The tag exists on all six material registries, and the mod puts the black hole head in it (it's made from a barrier, so it stays in creative). To keep one of your own parts out, add it at `data/fletcherstrestle/tags/fletcherstrestle/arrow_head/never_random.json` (or `bow_limb`, `arrow_fletching`, ...):
+
+```json
+{ "values": ["mypack:wish_tip"] }
+```
+
+Lists you write yourself are used as written: the `limbs` of `random_assembly` and the `mob_armory` data map ignore the tag. A tag that covers a whole registry is ignored too, so a roll always finds a part.
+
 ### Effect descriptions (Java)
 `MaterialEffect` has an optional `describe()` returning a short trait name. The guidebook's material tables are generated from the registries and list whatever traits your effects describe; effects that return nothing simply don't appear.
 
@@ -247,11 +256,13 @@ prices, and the rope block that `deploy_rope` uses.
 |------|-------|
 | Garland feathers and their colours | item data map `data/<ns>/data_maps/item/garland_feather.json`, e.g. `{"values": {"mypack:peacock_feather": {"colour": "#1F7A8C"}}}` |
 | Garland strings | item tag `fletcherstrestle:garland_strings` |
-| Bolt Warden body blocks | block tag `fletcherstrestle:garrison_golem_body` |
-| What winds a warden up | item tag `fletcherstrestle:mechanisms` |
-| Warden drops | loot table `fletcherstrestle:entities/garrison_golem` (the trigger), plus two of the logs it was built from |
-| Warden repairs | item tag `minecraft:planks` |
-| Warden looks | by log name for the eleven vanilla woods, else the closest map colour; textures in `textures/entity/garrison_golem/` |
+| Bolt Warden body blocks | block tags `fletcherstrestle:garrison_golem_body` (the T) and `fletcherstrestle:garrison_golem_core` (the middle: a gold block, and `c:storage_blocks/brass`) |
+| Warden drops | loot table `fletcherstrestle:entities/garrison_golem` (one or two gold ingots), plus two of the logs it was built from |
+| Statue drop | block loot table `fletcherstrestle:blocks/warden_statue` (copies the warden, its name, its orders and its pose onto the item) |
+| Warden and statue repairs | item tag `minecraft:planks` |
+| Springs, winding and which players a warden shoots | server config `[garrison]`: `run_down`, `spring_minutes`, `spring_bolts`, `winding_minigame`, `retaliate`, `teammates_are_owners`, `on_sight_orders` |
+| Garrison Orders | item `fletcherstrestle:garrison_orders`; the orders are the data component `fletcherstrestle:orders` (`players`: a list of `name`, optional `id` UUID and `foe`; `others_on_sight`), on the sheet and on a statue item |
+| Warden looks | by log name for the eleven vanilla woods, else the closest map colour; textures in `textures/entity/garrison_golem/` (`nutcracker.png` is drawn over the wood from 24 to 26 December: its clear pixels, the head among them, show the wood) |
 | Emplacement targets | entity type tags `fletcherstrestle:garrison_targets` / `garrison_ignores` |
 | Emplacement range and cone, warden radius | server config `[garrison]` (range is measured across the ground) |
 | Structure biomes | tags `fletcherstrestle:has_structure/fletchers_camp` and `has_structure/ranger_watchtower` |
@@ -260,6 +271,9 @@ prices, and the rope block that `deploy_rope` uses.
 | Watchtower weathering | processor list `fletcherstrestle:ranger_watchtower` |
 | Village ranges | template pools `fletcherstrestle:additions/minecraft/village/<style>/terminators` (and `zombie/terminators` for desert and savanna), weight 1 against vanilla's four street caps: override with other weights, or with an empty `elements` list to stop them (the desert pools also carry a second copy of desert's two caps) |
 | Sounds | every sound event is in `assets/fletcherstrestle/sounds.json`: replace or retune any of them from a resource pack |
+
+### Bolt Warden statues in structures
+A warden statue is the block `fletcherstrestle:warden_statue` (two blocks tall, `half=lower|upper`, `facing`, `pose` = `attention`, `salute`, `at_ease`, `on_guard` or `run_down`). Its warden lives in the lower half's block entity: `Wood`, `Logs`, `Health` (out of 40), `Owner`, `OwnerName`, `CustomName`, and `Orders` (as the `fletcherstrestle:orders` component). Leave `Owner` out and the statue belongs to the first player who winds it up, as the Ranger's Watchtower does. The item carries the same data as the component `fletcherstrestle:warden`, its orders as `fletcherstrestle:orders`, and the pose as `minecraft:block_state`.
 
 ### Level ground: `fletcherstrestle:level_jigsaw`
 The Ranger's Watchtower uses this structure type: every field of

@@ -13,7 +13,7 @@ The Riser is the core of your weapon. Metal risers are heavier but significantly
 | **Copper** | 400 | Conductive |
 | **Iron** | 750 | High Precision (x0.2) |
 
-**Conductive** : If an entity is shot by a bow that has a copper riser, and a thunderstorm is ongoing, the entity will get struck by lightning.
+**Conductive** : During a thunderstorm, an entity shot with a copper-riser bow is struck by lightning half a second after the hit: 5 more damage, and whatever else lightning does (a creeper becomes charged, a pig turns into a zombified piglin). Only the target is struck: nothing near it gets hurt and no fires start.
 **High Precision** : Bows have a passive innacuracy, when an arrow is shot it has a random initial angle applied to it. The Iron Riser divides this angle by five!
 
 ### 🪵 Limb Materials (Wood Types)
@@ -62,49 +62,49 @@ An arrow's flight path, damage, and utility are determined by the combination of
 
 ### 1. Arrow Heads
 
-| Head Type | Damage Mult| Modifiers |
-| :--- | :--- | :--- |
-| **Flint** | 1x | None |
-| **Broadhead** | 1.15x | Hemorrhage |
-| **Bodkin Point**| 1x | Piercing |
-| **Barbed Tip** | 1x | Puller |
-| **Resonance Tip** | 1x | Resonance |
-| **Weighted Blunt**| 1.05x | Distance |
-| **Antler** | 1x | Hunts Game |
-| **Weighted Hook**| 0.5x | Grappling |
-| **Trailing Rope**| 0.3x | Rope |
-| **Glass Vial** | 0.4x | Potion Payload |
-| **Black Hole** ⚠️ | - | Singularity (creative-only) |
+| Head Type | Made from | Damage Mult| Modifiers |
+| :--- | :--- | :--- | :--- |
+| **Flint** | Flint | 1x | None |
+| **Broadhead** | Iron Ingot | 1.15x | Hemorrhage |
+| **Bodkin Point**| Copper Ingot | 1x | Piercing |
+| **Barbed Tip** | Iron Nugget | 1x | Puller |
+| **Resonance Tip** | Echo Shard | 1x | Resonance |
+| **Weighted Blunt**| Gold Ingot | 1.05x | Distance |
+| **Antler** | Antler | 1x | Hunts Game |
+| **Weighted Hook**| Weighted Hook | 0.5x | Grappling |
+| **Trailing Rope**| Rope | 0.3x | Rope |
+| **Glass Vial** | Glass Bottle | 0.4x | Potion Payload |
+| **Black Hole** ⚠️ | Barrier | - | Singularity (creative-only) |
 
 **Hemorrhage**: Applies the **Bleed** status effect for 3 seconds (60 ticks).
 **Piercing**: Ignores a portion of the target's armor value.
 **Puller**: Pulls the entity hit toward the shooter.
-**Resonance**: Deals 30% of the initial damage after a delay of 1 second.
+**Resonance**: Hits as usual, then again 1 second later for 30% of that damage.
 **Distance**: For each block travelled, the arrow deals 1% more damage.
 **Hunts Game**: 1.5x damage against game: deer, pheasants, rabbits, goats and hoglins (the `#fletcherstrestle:game` entity tag). Antlers drop from bucks, see [[The Hunt]].
 **Grappling**: Acts as a grapple, pulling the player to where the arrow landed. Beware of the speed and fall damage.
 **Rope**: If the arrow lands on the bottom of a block, it will place up to 20 rope blocks, allowing for easy vertical movement. Beware of the time, as it will only last 30 seconds. If broken, the rope won't drop itself.
 **Potion Payload**: Dip the empty Glass-Vial arrow in a Dipping Vat filled with any potion to tip it with that potion. On hit, the vial shatters and splashes the potion onto whatever it struck. See the [[Glass Vial Potion Arrows]] page for the full flow.
-**Singularity** ⚠️ *(creative-only)*: Assembled with a **Barrier**, so it stays creative-only. On impact it spawns a black hole set piece that, over roughly 35 seconds, frictionlessly drags in and devours everything nearby: blocks (including block entities like chests), dropped items, and mobs, carving an expanding crater. Crossing the event horizon is instant death.
+**Singularity** ⚠️ *(creative-only)*: Assembled with a **Barrier**, so it stays creative-only. On impact it spawns a black hole set piece that, over roughly 35 seconds, frictionlessly drags in and devours everything nearby: mobs, players and dropped items from up to 52 blocks away, and blocks (including block entities like chests) out to 34 blocks, carving an expanding crater. Crossing the event horizon is instant death.
 
 ### 2. Arrow Shafts
-The shaft material defines the "Weight" of the arrow, affecting how much gravity and drag influence its flight.
+The shaft material sets the arrow's weight: how fast it falls in flight.
 
-| Wood Type | Gravity Mult | Velocity Mult | Modifier |
-| :--- | :--- | :--- | :--- |
-| **Oak** | 1x | 1x | None |
-| **Birch** | 0.9x  | 1x | None |
-| **Spruce** | 1.1x  | 1x | None |
-| **Jungle** | 1x  | 1x | Bounce |
-| **Acacia** | 1x | 1x | Boost |
-| **Dark Oak** | 1x | 1x | Pierce |
-| **Mangrove** | 1x | 1x | Slower |
-| **Cherry** | 1x | 1x  | Health Steal |
-| **Pale Oak** | 1x | 1x | Backstab |
-| **Crimson** | 1x | 1x  | Executioner |
-| **Warped** | 1x | 1x | Translocation |
+| Wood Type | Made from | Gravity Mult | Velocity Mult | Modifier |
+| :--- | :--- | :--- | :--- | :--- |
+| **Oak** | Rough Oak Limb or Stick | 1x | 1x | None |
+| **Birch** | Rough Birch Limb | 0.7x  | 1x | None |
+| **Spruce** | Rough Spruce Limb | 1.3x  | 1x | None |
+| **Jungle** | Rough Jungle Limb | 1x  | 1x | Bounce |
+| **Acacia** | Rough Acacia Limb | 1x | 1x | Boost |
+| **Dark Oak** | Rough Dark Oak Limb | 1x | 1x | Pierce |
+| **Mangrove** | Rough Mangrove Limb | 1x | 1x | Slower |
+| **Cherry** | Rough Cherry Limb | 1x | 1x  | Health Steal |
+| **Pale Oak** | Rough Pale Oak Limb | 1x | 1x | Backstab |
+| **Crimson** | Rough Crimson Limb | 1x | 1x  | Executioner |
+| **Warped** | Rough Warped Limb | 1x | 1x | Translocation |
 
-**Bounce**: Allows the arrow to bounce up to 3 times off a block. Each bounce has an 85% chance of happening.
+**Bounce**: Allows the arrow to bounce up to 3 times off a block, keeping 66% of its speed each time, so you can bank a shot round a corner. Each bounce has an 85% chance of happening.
 **Boost**: After 0.5s, the arrow receives a 40% speed boost.
 **Pierce**: Has the Piercing enchant by default: passes through one entity before stopping.
 **Slower**: Gives the enemy Slowness III for 4 seconds (80 ticks).
@@ -116,16 +116,16 @@ The shaft material defines the "Weight" of the arrow, affecting how much gravity
 ### 3. Fletchings (Stability & Accuracy)
 Fletchings control the arrow's "Drag" (how fast it slows down in the air) and its "Spread" (random deviation).
 
-| Fletching Type | Inaccuracy Mult | Modifiers |
-| :--- | :--- | :--- |
-| **Feather** | 1.0x | None |
-| **Rigid** | 0.84x | None |
-| **Trailing** | 0.75x | Stable |
-| **Serrated** | 1x | Homing |
-| **Bound** | 1x | Recovery |
-| **Vex** | 1x | Ghostly |
-| **Coloured Feathers** (Red, Blue, Green, Cyan, Light Gray, Brown) | 1.0x | None |
-| **Pheasant Feather** | 0.9x | None |
+| Fletching Type | Made from | Inaccuracy Mult | Modifiers |
+| :--- | :--- | :--- | :--- |
+| **Feather** | Feather | 1.0x | None |
+| **Rigid** | Flint | 0.84x | None |
+| **Trailing** | String | 0.75x | Stable |
+| **Serrated** | Phantom Membrane | 1x | Homing |
+| **Bound** | Leather | 1x | Recovery |
+| **Vex** | Vex Armor Trim (smithing template) | 1x | Ghostly |
+| **Coloured Feathers** (Red, Blue, Green, Cyan, Light Gray, Brown) | The coloured feather | 1.0x | None |
+| **Pheasant Feather** | Pheasant Feather | 0.9x | None |
 
 
 **Homing**: Will (partially) home toward the aimed entity.

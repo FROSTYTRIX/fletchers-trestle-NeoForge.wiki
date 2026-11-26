@@ -14,10 +14,11 @@ The guide is a **Patchouli** book, so Patchouli must be installed to use it. Pat
 ## Contents
 The book is organised into categories, each with illustrated entries and inline crafting recipes:
 
-* **Getting Started**: your first bow and the crafting pipeline.
-* **Woodworking Stations**: the [[Shaving Horse|The Shaving Horse]], the [[Steam Box|The Steam Box]], and [[Flax Farming]], each with its craft.
-* **Modular Equipment**: [[Modular Bows]], [[Modular Arrows]], [[Modular Crossbows]], and the [[Quiver|The Quiver]].
-* **Companions**: [[Eagles]], including a live rotating eagle render.
+* **Getting Started**: [[Your First Bow]], [[Villager Trades]], what's [[Out in the World]], and [[Tournaments]].
+* **Woodworking Stations**: the [[Shaving Horse|The Shaving Horse]], the [[Steam Box|The Steam Box]], [[Flax Farming]], the [[Fletching Table|The Fletching Table]] and the Dipping Vat, each with its craft, plus [[Linen]], the [[Weapon Rack|The Weapon Rack]], [[Nails & Garlands]] and the [[Arrow Slit|The Arrow Slit]].
+* **Modular Equipment**: [[Modular Bows]], [[Composite Bows]], [[Modular Arrows]], [[Modular Crossbows]], the [[Quiver|The Quiver]], and [[Horseback Archery]].
+* **Companions**: [[Eagles]], including a live rotating eagle render, and [[The Garrison]].
+* **The Hunt**: deer, pheasants and the hunting garb (see [[The Hunt]]).
 * **Reference**: the full [[Materials & Stats]] tables, [[Enchantments]], and [[Archery Skills]].
 
 ## Tips

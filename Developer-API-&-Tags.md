@@ -32,11 +32,12 @@ Other tags:
 | Tag | Use |
 |-----|-----|
 | `fletcherstrestle:garland_strings` (item) | Strings a garland can be woven on |
-| `fletcherstrestle:mechanisms` (item) | Fits the Crossbow Bench's trigger slot and winds up a Bolt Warden |
+| `fletcherstrestle:mechanisms` (item) | Fits the Crossbow Bench's trigger slot |
 | `fletcherstrestle:quivers` (item) | Every quiver |
 | `fletcherstrestle:enchantable/quiver` (item) | What Gathering and Sorting go on (holds `#quivers`) |
 | `minecraft:dyeable` (item) | The mod adds its quivers, the modular bow and the hunting garb: dye recipe and cauldron wash, as for leather armour |
-| `fletcherstrestle:garrison_golem_body` (block) | Blocks a Bolt Warden is built from (stripped logs and woods) |
+| `fletcherstrestle:garrison_golem_body` (block) | The T a Bolt Warden is built from (stripped logs and woods) |
+| `fletcherstrestle:garrison_golem_core` (block) | The middle of a Bolt Warden's T (a gold block, and `c:storage_blocks/brass` where a mod adds one) |
 | `fletcherstrestle:garrison_targets` (entity type) | Shot by emplacements even though they aren't hostile |
 | `fletcherstrestle:garrison_ignores` (entity type) | Never shot by emplacements |
 | `fletcherstrestle:game` (entity type) | Game: the antler head's bonus applies (deer, pheasants, rabbits, goats, hoglins) |
@@ -44,6 +45,7 @@ Other tags:
 | `fletcherstrestle:eagle_food` (item) | Tames, heals and breeds an eagle (raw rabbit, cod, salmon, venison, pheasant) |
 | `fletcherstrestle:deer_food`, `pheasant_food` (item) | Tempts and breeds deer, pheasants |
 | `fletcherstrestle:has_spawn/deer`, `has_spawn/pheasant` (biome) | Where they spawn |
+| `fletcherstrestle:never_random` (any of the six material registries) | Never picked at random: the Fletcher's trades and the `random_assembly` loot function skip it. Holds the black hole head |
 
 ---
 
@@ -60,6 +62,11 @@ Six datapack registries hold material definitions:
 
 All six are **synced to clients**: modpacks must ship the datapack
 on both server and client.
+
+They take tags like any registry, under the registry's id:
+`data/<ns>/tags/fletcherstrestle/<registry>/<tag>.json`. The black hole head's
+`never_random` tag, for example, is
+`data/fletcherstrestle/tags/fletcherstrestle/arrow_head/never_random.json`.
 
 Schema for each JSON: ingredient + stats + optional texture override +
 optional list of behaviors (effects). Full schemas in
@@ -89,6 +96,11 @@ Other components used:
 * `fletcherstrestle:max_quiver_slots`: int, capacity of a quiver.
 * `fletcherstrestle:bound_eagle`: UUID, eagle bound to an
   Eagle Whistle.
+* `fletcherstrestle:warden`: the Bolt Warden a statue item holds (wood,
+  logs, health, owner and name).
+* `fletcherstrestle:orders`: Garrison Orders, on the sheet and on a
+  statue item: `players` (a list of `name`, optional `id` UUID and
+  `foe`) and `others_on_sight`.
 
 ---
 

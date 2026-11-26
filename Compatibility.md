@@ -19,7 +19,8 @@ JEI displays custom tabs for the mod-specific mechanics:
 
 * **Steaming:** Shows which Rough Limbs can be processed in the **Steam Box** and the time required.
 * **Shaving:** Displays the wood types compatible with the **Shaving Horse** and Drawknife.
-* **Fletching:** Illustrates the 3-slot assembly process for **Modular Bows**, **Crossbows**, and **Arrows**.
+* **Fletching:** Illustrates the 3-slot assembly process for **Modular Bows** and **Crossbows**.
+* **Fletching (Arrows):** one page per **arrow head**, with the item that makes it (an Iron Ingot for a Broadhead, a Copper Ingot for a Bodkin Point...). Press `R` over an arrow to see its own head, shaft and fletching, or `U` over a shaft or fletching item to see every head it goes with.
 * **Dipping:** Shows the **Dipping Vat** potion-arrow recipes.
 
 **Pro-Tip:** Hover over a component (like a **Wood Riser**) in JEI and press `U` (default) to see every modular recipe that component can be used in.
@@ -29,6 +30,8 @@ All three "what am I looking at" tooltip mods are supported (TheOneProbe on NeoF
 
 * its **water tank** and current **contents** (through each mod's built-in fluid/inventory providers), and
 * a **live status line**: *Steaming: 42%*, *Steaming paused: no heat below*, *Steaming paused: needs water*, or *Idle*.
+
+With Jade or WTHIT, pointing at a **Bolt Warden** shows its spring, its owner and its orders, and at a **warden statue** its wood, owner, cracks and orders.
 
 These integrations are soft dependencies: install whichever you prefer (or none) and everything else works the same.
 
@@ -43,6 +46,9 @@ potions made of custom effects work like any other:
 
 ## 🎒 Curios (NeoForge) and Trinkets (Fabric)
 Quivers fit Curios' **back** slot on NeoForge, or Trinkets' **back** slot on Fabric (Fletcher's Trestle gives players one). Bows and crossbows draw from a worn quiver before anything else, the quiver HUD and scroll key follow it, Gathering fills it, and it hangs on your back where everyone can see it. See [[The Quiver]]. Both are optional: without them, quivers live in your inventory as before.
+
+## 🤝 FTB Teams
+A **Bolt Warden** treats its owner's teammates as owners: it never shoots them and stands up for them when another player hurts them. With [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) installed its parties count, as well as vanilla scoreboard teams (`/team`). Server owners can switch this off with `teammates_are_owners`. Teammates can also give the wardens [Garrison Orders](The-Garrison#-garrison-orders), and on PvP servers (`on_sight_orders`) those orders can have them shoot everyone else on sight. See [The Garrison](The-Garrison).
 
 ## 🌦️ Serene Seasons
 Flax is a **spring and summer** crop (block and item tags `sereneseasons:spring_crops` and `summer_crops`). What happens out of season is Serene Seasons' own `out_of_season_crop_behavior` setting.

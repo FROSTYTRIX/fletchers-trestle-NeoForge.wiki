@@ -35,4 +35,4 @@
 * **Effect:** The quiver keeps itself in order: **matching arrows merge** into one stack and loaded slots pack to the front, empty ones last. Scrolling skips empty slots, and the selection stays on the arrow it was on. It tidies when arrows go in or out, and when you close the quiver's screen.
 
 ### 🧪 Compatibility
-Most standard vanilla enchantments (Power, Punch, Flame) remain compatible with Modular Bows, though their effectiveness may scale differently based on the weapon's base stats.
+Vanilla bow enchantments work on Modular Bows. **Power** adds to the damage of every arrow the bow fires, modular arrows included (Power V more than doubles it), **Punch** knocks back and **Flame** sets arrows alight. **Infinity** only spares plain arrows, as on a vanilla bow.

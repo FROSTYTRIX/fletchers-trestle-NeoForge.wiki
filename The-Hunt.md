@@ -12,7 +12,7 @@ Deer graze in small herds (two to four) in **forests, taiga, meadows, cherry gro
 | **Watching** | A deer that notices you raises its head, ears forward, and stares |
 | **Bolting** | Come closer and it snorts the alarm and runs, white tail flagged, and the whole herd runs with it |
 
-Wolves set them off too, and so does anything that hurts one of them. **Sneaking** roughly halves how far off they notice you; [hunting garb](#-hunting-garb) takes off more.
+Wolves set them off too, and so does anything that hurts one of them. Drop one with a single arrow and the rest bolt all the same. **Sneaking** roughly halves how far off they notice you; [hunting garb](#-hunting-garb) takes off more.
 
 **Apples** and **sweet berries** tempt and breed them.
 
