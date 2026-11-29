@@ -52,12 +52,24 @@ See [[Composite Bows]] for what the toggle unlocks.
 
 #### Marksmanship
 
+Under `[marksmanship]`:
+
+* `archery_skill_enabled` (default `true`): master switch for archery XP
+  and the skill tree. Off, nobody earns XP or spends points, and skills
+  and capstones have no effect.
+* `xp_per_hit` (default `2`): archery XP for landing an arrow on a living
+  target.
+* `xp_headshot_bonus` (default `3`): extra XP when that hit is a headshot.
+* `xp_per_kill` (default `5`): extra XP when the hit kills the target.
+* `max_level` (default `50`): the archery level cap. Each level gives one
+  skill point.
 * `capstone_cost` (default `10`): skill points a capstone costs.
 * `max_capstones` (default `2`): how many of the three capstones one
   archer may own. With the default `max_level` of 50, three maxed
   branches plus two capstones spend every point.
 
-See [[Archery Skills]] for the capstones themselves.
+See [[Archery Skills]] for what counts as a headshot and what the
+capstones do.
 
 #### World
 
