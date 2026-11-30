@@ -16,8 +16,10 @@ The files are the same on NeoForge and Fabric (Fabric reads them through Forge C
   players' backs.
 * `bow_on_back` (default `true`, under `[rendering]`): sling a modular bow the
   player isn't holding across their back.
-* **Quiver HUD Position** (`quiver_hud_x`, `quiver_hud_y`): adjust
-  the X and Y coordinates of the Quiver ammo overlay on your screen.
+* **Quiver HUD Position** (`quiver_hud_x` default `0`, `quiver_hud_y`
+  default `15`, under `[hud_settings]`): adjust the X and Y coordinates
+  of the Quiver ammo overlay on your screen. X is measured from the
+  middle of the screen, Y down from the top.
 
 ### Server (synced & locked to server)
 
