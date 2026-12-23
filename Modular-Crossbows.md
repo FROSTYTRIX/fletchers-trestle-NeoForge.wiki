@@ -27,11 +27,10 @@ A crossbow keeps the **Tuning %** and woods of the bow it was made from, and the
 | Limbs | Reload at 100% tuning |
 |---|---|
 | Birch | 0.65 s |
-| Jungle | 1.15 s |
+| Jungle, Pale Oak | 1.15 s |
 | Oak, Acacia, Cherry, Warped | 1.25 s |
 | Spruce, Mangrove | 1.4 s |
 | Crimson | 1.5 s |
-| Pale Oak | 1.65 s |
 | Dark Oak | 2.2 s |
 
 **Quick Charge** takes 20% off per level, as on a vanilla crossbow, and a **Magazine** doubles the time. A [[Bolt Warden|The Garrison]] reloads a post at the crossbow's own speed. Pillagers holding a modular crossbow load at vanilla's 1.25 s.

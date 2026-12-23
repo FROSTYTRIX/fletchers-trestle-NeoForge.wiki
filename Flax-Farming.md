@@ -3,7 +3,7 @@
 > Flax is cultivated to produce **Flax String**, a farmable, fully renewable alternative to spider silk for modular bow construction: cheaper to get, but weaker to shoot (0.85x velocity, and a shaky overdraw).
 
 ## 🌿 Obtaining Seeds
-**Flax Seeds** can be found by breaking standard wilderness vegetation (with the same drop rate as wheat seeds):
+**Flax Seeds** drop **3%** of the time when you break wild grass and ferns:
 * Short Grass
 * Tall Grass
 * Ferns
@@ -14,16 +14,16 @@ You don't have to farm flax to get started: it turns up in chests, including rea
 
 | Chest | Flax String | Flax | Flax Seeds |
 | :--- | :--- | :--- | :--- |
-| Village - Fletcher | 85% *(2–5)* | 75% *(3–6)* | - |
-| Village - Shepherd | 65% *(2–4)* | 80% *(4–8)* | - |
-| Village - Plains / Savanna / Taiga house | - | 60% *(2–5)* | 65% *(2–5)* |
-| Village - Desert house | - | 60% *(2–5)* | 65% *(2–5)* |
-| Village - Snowy house | - | - | 65% *(2–5)* |
-| Village - Temple | - | - | 50% *(1–4)* |
-| Shipwreck supply | 50% *(1–4)* | 60% *(2–6)* | - |
-| Pillager outpost | 55% *(1–3)* | - | 55% *(1–4)* |
+| Village - Fletcher | 72% *(2–5)* | 56% *(3–6)* | - |
+| Village - Shepherd | 42% *(2–4)* | 64% *(4–8)* | - |
+| Village - Plains / Savanna / Taiga house | - | 36% *(2–5)* | 42% *(2–5)* |
+| Village - Desert house | - | 36% *(2–5)* | 42% *(2–5)* |
+| Village - Snowy house | - | - | 42% *(2–5)* |
+| Village - Temple | - | - | 25% *(1–4)* |
+| Shipwreck supply | 25% *(1–4)* | 36% *(2–6)* | - |
+| Pillager outpost | 30% *(1–3)* | - | 30% *(1–4)* |
 
-A **fletcher's chest** is the jackpot: it almost always holds enough Flax String to immediately string a bow.
+A **fletcher's chest** is your best bet: most of the time it holds enough Flax String to string a bow right away.
 
 > [!NOTE]
 > Chest loot is rolled the **first time a chest is opened**. Chests you had already looted before installing/updating won't contain flax.

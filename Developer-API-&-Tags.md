@@ -22,10 +22,13 @@ want a slot to take without a def of their own.
 |-----|---------------|
 | `fletcherstrestle:bow_risers` | Riser slot |
 | `fletcherstrestle:bow_limbs` | Bow limb slot (pliable / steamed limbs) |
-| `fletcherstrestle:rough_limbs` | Arrow shaft slot (unsteamed limbs + sticks) |
+| `fletcherstrestle:rough_limbs` | Arrow shaft slot (unsteamed limbs) |
 | `fletcherstrestle:bow_strings` | Bow string slot |
 | `fletcherstrestle:arrow_heads` | Arrow head slot |
 | `fletcherstrestle:arrow_fletching` | Arrow fletching slot |
+
+(Before 2.10.1 a part also had to be in its tag: the slot took it, but
+nothing came out.)
 
 Other tags:
 

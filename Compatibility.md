@@ -14,6 +14,8 @@ The mod runs on both loaders, with the same content and the same config files. A
 
 On Fabric the mod needs [Fabric API](https://modrinth.com/mod/fabric-api) and [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port).
 
+The **Forge version for Minecraft 1.20.1** has the NeoForge integrations above, but no config screen and no Potion Blender support: see [[Minecraft 1.20.1]].
+
 ## 🔍 Just Enough Items (JEI)
 JEI displays custom tabs for the mod-specific mechanics:
 
@@ -57,6 +59,11 @@ Flax is a **spring and summer** crop (block and item tags `sereneseasons:spring_
 * **Cutting board** (with a knife): pheasant → 2 Chicken Cuts + bone meal, cooked pheasant → 2 Cooked Chicken Cuts + bone meal, venison → 2 Minced Beef.
 * Pheasant counts as **chicken** (`c:foods/raw_chicken`, `c:foods/cooked_chicken`), so chicken soup, dumplings and the chicken sandwich take it; venison and pheasant count as **meat** (`c:foods/raw_meat`, `c:foods/cooked_meat`) for cabbage rolls, dog food and the barbecue stick.
 * Both are in `minecraft:meat`, so wolves eat them, Farmer's Delight or not.
+
+## ⚒️ Overgeared
+[Overgeared](https://modrinth.com/mod/overgeared) opens its own fletching station when you use a fletching table. With both mods installed, a plain click on a fletching table opens this mod's [[Fletching Table|The Fletching Table]], where modular bows, crossbows and arrows are made, and a click while **sneaking** opens Overgeared's station. (Before 2.10.1, Overgeared's station always opened and this mod's table never did.) Tested with Overgeared 1.7.2.1.
+
+To keep only this mod's table, set `enableFletchingRecipes` to `false` under "Arrow Fletching Settings" in Overgeared's server config. On 1.21.1 vanilla arrows can't be crafted then, as Overgeared's recipe for them only works in its station. This mod's [plain arrows](Modular-Arrows#plain-arrows) (flint, a stick and a feather) can take their place: they make tipped arrows in the Dipping Vat and spectral ones with glowstone dust.
 
 ## ⚔️ Apotheosis
 Tested with Apotheosis 8.5.4: modular bows and crossbows fall in its **bow** loot category, so they roll affixes and sockets at the Reforging Table and in loot, and fire as usual once reforged. Nothing to set up.

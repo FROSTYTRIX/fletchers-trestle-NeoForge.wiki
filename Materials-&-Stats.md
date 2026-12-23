@@ -29,7 +29,7 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 | **Dark Oak** | 35:1.75 | 1.6x | None |
 | **Mangrove** | 22:1.1 | 1x | Amphibious |
 | **Cherry** | 20:1 | 0.85x | Slow Fall |
-| **Pale Oak** | 26:1.3 | 1x | None |
+| **Pale Oak** | 18:0.9 | 1.1x | Untraceable |
 | **Crimson** | 24:1.2 | 1.1x | Ignited |
 | **Warped** | 20:1 | 1x | No Gravity |
 
@@ -40,10 +40,11 @@ The wood type of your **Pliable Limbs** determines the primary firing characteri
 **Slow Fall**: While the player draws/aims mid-air, he is given the slow-falling effect.
 **Ignited**: Bow has Flame enchant by default
 **Warped**: Arrows shot from this bow will fly straight. They are not affected by gravity.
+**Untraceable**: A mob hit by the bow's arrows doesn't learn who shot it. It won't come after you or rouse its friends, unless it was already after you or can see you. The kill, the XP and the drops are still yours. Deer and pheasants still run, but not away from you: a herd scatters every which way. Piglins, hoglins, zoglins, the Warden and [[Bolt Wardens|The Garrison]] aren't fooled.
 
 These traits travel with **any** arrow the bow fires, vanilla arrows included, and with the arrows of mobs carrying modular bows.
 
-> **Pale oak** doesn't grow in this version of the game, so its limbs are only found, in Trial Chamber vaults and supply chests. See [[Out in the World]].
+> **Pale oak** doesn't grow in this version of the game, so its limbs are only found, in Trial Chamber vaults and supply chests. See [[Out in the World]]. On Minecraft 1.20.1, which has no Trial Chambers, they're in dungeon, stronghold and ancient city chests: see [[Minecraft 1.20.1]].
 
 ### 🧵 String Types
 | String | Velocity Mult | Durability Cost | Modifiers |

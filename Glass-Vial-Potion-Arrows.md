@@ -12,9 +12,9 @@
    for example): every effect is kept, on the arrow and in any bottle you
    fill back out of the vat. Only the same potion tops up a vat that
    already holds one.
-3. **Dip the Glass-Vial arrow** in the filled vat: sneak-right-click
-   the vat while holding the arrow. The arrow comes out tipped with
-   that potion.
+3. **Dip the Glass-Vial arrow** in the filled vat: right-click the vat
+   while holding the arrow. The arrow comes out tipped with that potion.
+   One potion fills four arrows.
 
 The resulting arrow tooltip names the potion contents, e.g. *"Potion
 Arrow (Strength II)"*.
@@ -31,6 +31,16 @@ When a Glass-Vial arrow hits anything:
 
 Because the payload is the potion, Glass-Vial arrows do **0.4× base
 damage**: they're a delivery system, not a damage type.
+
+## Tipped arrows
+
+The vat makes vanilla **tipped arrows** too. Right-click it with sixteen
+arrows in your hand and one potion in the vat, and you get sixteen back.
+Use vanilla arrows, or (since 2.10.1) plain modular ones made of flint, a
+stick and a feather. Other modular arrows would lose their parts, so the
+vat leaves them alone.
+
+Plain water doesn't tip anything.
 
 ## Stat summary
 

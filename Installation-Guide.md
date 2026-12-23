@@ -2,6 +2,8 @@
 
 To play **Fletcher's Trestle**, you need Minecraft 1.21.1 with either the **NeoForge** or the **Fabric** mod loader. Both get the same mod, with the same content, from version 2.9.0 on: just pick the jar for your loader.
 
+Playing on **Minecraft 1.20.1**? There's a Forge version of 2.10.1 for it, which also runs on NeoForge 1.20.1: see [[Minecraft 1.20.1]].
+
 ## 🛠️ Prerequisites
 * **Minecraft Version:** 1.21.1
 * **Mod Loader:** [NeoForge](https://neoforged.net/) (version 21.1.227 or higher) **or** [Fabric](https://fabricmc.net/) (Loader 0.16 or higher)

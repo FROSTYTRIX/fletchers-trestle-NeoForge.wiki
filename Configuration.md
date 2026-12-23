@@ -10,6 +10,8 @@
 
 The files are the same on NeoForge and Fabric (Fabric reads them through Forge Config API Port). You can also edit them in game: from the Mods screen on NeoForge, or from [Mod Menu](https://modrinth.com/mod/modmenu) on Fabric (the same screen).
 
+On **Minecraft 1.20.1** there's no config screen, and the server file is in each world's `serverconfig/` folder instead (a copy in `defaultconfigs/` is used for new worlds). The options are the same: see [[Minecraft 1.20.1]].
+
 ### Client (local UI only)
 
 * `quiver_on_back` (default `true`, under `[rendering]`): show quivers on

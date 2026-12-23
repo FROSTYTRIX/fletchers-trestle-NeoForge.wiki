@@ -1,6 +1,7 @@
 ### 🚀 Getting Started
 * [[Home]]
 * [[Installation Guide]]
+* [[Minecraft 1.20.1]]
 * [[Your First Bow]]
 * [[The Fletcher's Guide]]
 

@@ -3,7 +3,7 @@
 > The center of the fletching craft where modular components are assembled into finished weapons and arrows.
 
 ## Obtaining
-Fletcher's Trestle utilizes the standard vanilla **Fletching Table**. If you have the mod installed, right-clicking the table will open a custom assembly interface instead of the vanilla UI (nothing lol).
+Fletcher's Trestle utilizes the standard vanilla **Fletching Table**. If you have the mod installed, right-clicking the table will open a custom assembly interface instead of the vanilla UI (nothing lol). To place a block against it, sneak, as at any workstation.
 
 ## Usage
 The Fletching Table interface features two tabs: **Modular Bow** and **Modular Arrow**. 
@@ -35,7 +35,7 @@ Both numbers are server config (`restring_repair`, `retune_cost`), see [[Configu
 Every weapon finished here records **who made it**: its tooltip reads *Made by &lt;you&gt;*. Weapons bought from a Fletcher read *Made by a village fletcher*. The stamp survives restringing and the [[Crossbow Bench|The Crossbow Bench]].
 
 ### Arrow Assembly
-The Fletching Table is also used to create **Modular Arrows** by combining an **Arrow Head**, **Shaft**, and **Fletching**.
+The Fletching Table is also used to create **Modular Arrows** by combining an **Arrow Head**, **Shaft**, and **Fletching**. Flint, a stick and a feather make four plain ones.
 This has no minigame (for now ?).
 
 ## Technical Details

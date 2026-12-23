@@ -92,6 +92,19 @@ Turns a bare `fletcherstrestle:modular_bow` or `modular_crossbow` in any loot ta
 { "function": "fletcherstrestle:random_assembly", "min_tuning": 0.6, "max_tuning": 0.95, "limbs": ["pale_oak"] }
 ```
 
+### Loot modifiers: `fletcherstrestle:add_item`
+The flax, flax seeds and Mechanical Triggers the mod adds to vanilla loot are loot modifiers in `data/fletcherstrestle/loot_modifiers/`:
+
+```json
+{ "type": "fletcherstrestle:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_fletcher" },
+    { "condition": "minecraft:random_chance", "chance": 0.72 } ],
+  "item": "fletcherstrestle:flax_string", "min_count": 2, "max_count": 5 }
+```
+
+`min_count` and `max_count` are optional (1 by default). A `random_chance` is the chance the item turns up. Before 2.10.1, NeoForge rolled it twice (a chance of 0.7 gave 49%); the built-in chances were changed in 2.10.1 to match what NeoForge players got, apart from grass (0.03) and the pillager outpost's trigger (0.5).
+
 ### Random parts: `#fletcherstrestle:never_random`
 The Fletcher's trades (arrows, bows, crossbows) and `random_assembly` pick from every registered material, so your materials turn up there on their own. A part tagged `#fletcherstrestle:never_random` is left out. The tag exists on all six material registries, and the mod puts the black hole head in it (it's made from a barrier, so it stays in creative). To keep one of your own parts out, add it at `data/fletcherstrestle/tags/fletcherstrestle/arrow_head/never_random.json` (or `bow_limb`, `arrow_fletching`, ...):
 
@@ -100,6 +113,11 @@ The Fletcher's trades (arrows, bows, crossbows) and `random_assembly` pick from 
 ```
 
 Lists you write yourself are used as written: the `limbs` of `random_assembly` and the `mob_armory` data map ignore the tag. A tag that covers a whole registry is ignored too, so a roll always finds a part.
+
+### Recipes that take modular arrows
+A `fletcherstrestle:dipping` recipe whose result is a modular arrow fills the arrow's head, which needs the `splash_potion` effect, and keeps its parts. With any other result the parts are lost, so only the **basic arrow** (flint head, oak shaft, plain feather) goes in. A recipe that gives modular or tipped arrows also needs a potion in the vat, not plain water.
+
+`fletcherstrestle:basic_arrow_crafting` is a `minecraft:crafting_shaped` recipe under another type, where a modular arrow has to be the basic one. The mod's `fletcherstrestle:spectral_arrow` is one. JEI shows these recipes, the recipe book doesn't.
 
 ### Effect descriptions (Java)
 `MaterialEffect` has an optional `describe()` returning a short trait name. The guidebook's material tables are generated from the registries and list whatever traits your effects describe; effects that return nothing simply don't appear.
@@ -141,13 +159,13 @@ head/shaft/fletching defs):
 
 - `ignite_arrow`: crimson limb
 - `set_arrow_no_gravity`: warped limb
-- `set_arrow_flag`: spruce punch, copper conductive
+- `set_arrow_flag`: spruce punch, copper conductive, pale oak untraceable (its arrows hurt as the damage type `fletcherstrestle:untraceable_arrow`: a vanilla arrow hit that's also in `#minecraft:no_anger`)
 - `apply_effect_to_shooter`: acacia limb speed buff
 
 **Arrow specials** (the arrow carries them out; on head/shaft/fletching):
 
 - `black_hole`: collapses into a black hole on impact
-- `splash_potion` (`radius`): can be dipped; splashes its potion on impact
+- `splash_potion` (`radius`): can be filled in the Dipping Vat; splashes its potion on impact
 - `resonance` (`delay`, `damage_factor`): delayed follow-up hit
 - `phase_through_blocks` (`blocks`): slips through cover (vex fletching)
 - `grapple` (`pull`, `max_ticks`, `max_distance`): reels the shooter in

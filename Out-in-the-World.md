@@ -1,6 +1,8 @@
 # Out in the World
 
 > Where the mod meets you away from your workshop: archers carrying modular weapons, Trial Chamber loot, and the one wood you can only find.
+>
+> On Minecraft 1.20.1 there are no bogged and no Trial Chambers. The Trial Chamber loot below turns up in dungeon, stronghold and ancient city chests there instead: see [[Minecraft 1.20.1]].
 
 ## 💀 Armed mobs
 

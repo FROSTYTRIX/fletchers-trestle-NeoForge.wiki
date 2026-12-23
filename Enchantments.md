@@ -1,6 +1,6 @@
 # Enchantments
 
-> Fletcher's Trestle introduces eight archery enchantments: six for bows and two for [[quivers|The Quiver]]. Find them at the **enchanting table**, as books from **Librarians**, on the Fletcher's **enchanted modular weapons**, and in **Trial Chamber** vaults (see [[Out in the World]]).
+> Fletcher's Trestle introduces eight archery enchantments: six for bows and two for [[quivers|The Quiver]]. Find them at the **enchanting table**, as books from **Librarians**, on the Fletcher's **enchanted modular weapons**, and in **Trial Chamber** vaults on 1.21.1 (see [[Out in the World]]).
 
 ### 🌬️ Gale Force
 * **Max Level:** 3

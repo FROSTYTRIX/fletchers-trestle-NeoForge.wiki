@@ -82,6 +82,8 @@ That's on top of what sneaking already does. **Loosing an arrow gives you away f
 
 An arrow loosed while you're **sneaking, in garb and not given away** hits **25% harder** (server config `ambush_damage`), unless its target was already after you. Every arrow of a multishot volley counts. Landing one earns **Never Saw It Coming**.
 
+**Pale oak** limbs go well with it: their arrows are **untraceable** (see [[Materials & Stats]]), so the game you hit never learns who shot it. A deer still bolts, but any which way, and its herd scatters; a pheasant still bursts up, but not away from you.
+
 ## 🏆 Advancements
 
 | Advancement | How to earn it |
